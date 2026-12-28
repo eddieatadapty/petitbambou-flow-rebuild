@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Petit BamBou Wrapped 2026</title>
-<meta name="description" content="A year of Petit BamBou reviews, your prices and five ideas for 2027, inside a snow globe. Happy New Year from Adapty.">
-<meta property="og:title" content="Petit BamBou, your 2026 in a snow globe">
-<meta property="og:description" content="A year of Petit BamBou reviews, your prices and five ideas for 2027, inside a snow globe. Happy New Year from Adapty.">
+<title>Petit BamBou × Adapty · Happy New Year 2027</title>
+<meta name="description" content="Petit BamBou: a year of reviews, your prices and five ideas for 2027. Happy New Year from Adapty.">
+<meta property="og:title" content="Petit BamBou: your 2026 in review, and five ideas for 2027">
+<meta property="og:description" content="Petit BamBou: a year of reviews, your prices and five ideas for 2027. Happy New Year from Adapty.">
 <meta property="og:url" content="https://eddieatadapty.github.io/petitbambou-flow-rebuild/wrapped.html">
 <meta property="og:image" content="https://eddieatadapty.github.io/petitbambou-flow-rebuild/assets/wrapped/petitbambou-wrapped-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,432 +15,379 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,700;1,900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-@property --s1{syntax:'<color>';inherits:true;initial-value:#101530}
-@property --s2{syntax:'<color>';inherits:true;initial-value:#22305c}
-@property --s3{syntax:'<color>';inherits:true;initial-value:#c77a8a}
-:root{--deep:#0f1134;--warm:#F4B85F;--snow:#EEF8F8;--snow2:#CFE7E7;--ink:#22242a;--inkacc:#147d85;--num:#F4B85F;--btn:#E9C660;--btnink:#22242a;--mini:#147d85;--base:#147d85;--base1:#20c2ce;--base2:#0c5257;--g1:#141640;--g2:#413d92;--g3:#7fd7d6;--halo:rgba(71,205,204,.45);--fd:'Lato',sans-serif;--fe:'Lato',sans-serif;--fes:italic;--few:900;--fw:800}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%;overflow:hidden;background:var(--deep);color:#fff;font-family:var(--fd);-webkit-font-smoothing:antialiased}
+:root{--deep:#0f1134;--warm:#F4B85F;--gold:#E8CC8A;--glow:#147d85;--fd:'Lato',sans-serif;--fw:700;--line:rgba(255,255,255,.12);--mute:rgba(255,255,255,.62);--soft:rgba(255,255,255,.84);--ser:'Instrument Serif',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--deep);color:#fff;font-family:var(--fd);-webkit-font-smoothing:antialiased;overflow:hidden}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:8px}
-em{font-family:var(--fe);font-style:var(--fes,italic);font-weight:var(--few,600);color:var(--warm);letter-spacing:-.01em}
-#root{position:fixed;inset:0;overflow:clip;--u:min(100vw/390,100svh/760);transition:--s1 1.4s,--s2 1.4s,--s3 1.4s;
-  background:linear-gradient(180deg,var(--s1) 0%,var(--s2) 46%,var(--s3) 82%)}
-@media(min-width:860px){#root{--u:min(100vw/1180,100svh/740)}}
-#front,#snow{z-index:4}
-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.layer{position:absolute;left:0;bottom:0;transition:transform 1.5s cubic-bezier(.45,.05,.15,1);will-change:transform;pointer-events:none}
-.layer svg{display:block;overflow:visible}
-#moon{position:absolute;width:calc(var(--u)*74);height:calc(var(--u)*74);border-radius:50%;left:76%;top:15%;transition:transform 1.6s cubic-bezier(.45,.05,.15,1),opacity 1.2s;
-  background:radial-gradient(circle at 38% 34%,#fffdf2,#ffeec4 60%,#f6d48f);box-shadow:0 0 calc(var(--u)*60) calc(var(--u)*14) rgba(255,232,176,.32)}
-#sun{position:absolute;left:50%;bottom:16%;width:calc(var(--u)*330);height:calc(var(--u)*330);margin-left:calc(var(--u)*-165);border-radius:50%;opacity:0;transform:translateY(60%);transition:transform 2.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s;
-  background:radial-gradient(circle,#fff6d8 0 22%,rgba(255,214,130,.75) 34%,rgba(255,190,110,0) 70%)}
-#root.dawn #sun{opacity:1;transform:none}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+em{font-family:var(--ser);font-style:italic;font-weight:400;color:var(--gold);letter-spacing:0}
+#bg{position:fixed;inset:0;background:
+  radial-gradient(80% 60% at 85% 0%,color-mix(in srgb,var(--glow) 34%,transparent),transparent 70%),
+  radial-gradient(60% 50% at 0% 100%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 70%),
+  var(--deep)}
+#bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px);background-size:100% 25vh;opacity:.25;mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+canvas.fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#app{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column}
 
-/* ── the globe ── */
-#gift{position:absolute;inset:0;transition:opacity .7s}
-.bokeh{position:absolute;inset:0;overflow:clip}
-.bokeh i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,var(--c) 0 58%,transparent 72%);opacity:.2;filter:blur(calc(var(--s)*.09));animation:tw 3.2s ease-in-out infinite;animation-delay:var(--dl)}
-@keyframes tw{0%,100%{opacity:.14}50%{opacity:.34}}
-.sill{position:absolute;left:-5%;right:-5%;bottom:0;height:var(--sill);background:linear-gradient(180deg,#fff,var(--snow) 30%,var(--snow2));border-radius:50% 50% 0 0/14% 14% 0 0;box-shadow:0 -10px 50px rgba(255,255,255,.12)}
-.gtext{position:absolute;z-index:3}
-.kick{font-weight:700;font-size:calc(var(--u)*12.5);letter-spacing:.01em;color:var(--warm)}
-.gtext h1{font-weight:var(--fw,800);font-size:calc(var(--u)*44);line-height:1.02;letter-spacing:-.03em;margin:calc(var(--u)*8) 0 calc(var(--u)*12);text-wrap:balance}
-.gtext p{font-size:calc(var(--u)*15.5);line-height:1.45;font-weight:500;color:rgba(255,255,255,.86);text-wrap:pretty}
-.globe{position:absolute;width:var(--D);height:calc(var(--D)*1.24);z-index:2;cursor:grab;touch-action:none;transform-origin:50% 96%;-webkit-tap-highlight-color:transparent}
-.globe:active{cursor:grabbing}
-.ball{position:absolute;left:0;top:0;width:var(--D);height:var(--D);border-radius:50%;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,var(--g1),var(--g2) 60%,var(--g3));box-shadow:0 0 calc(var(--D)*.24) var(--halo)}
-.ball svg.town{position:absolute;inset:0;width:100%;height:100%}
-.ball .art{position:absolute;left:50%;bottom:14%;width:25%;transform:translateX(-50%);filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
-.ball .bank{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%}
-.ball canvas{z-index:4}
-.glass{position:absolute;left:0;top:0;width:var(--D);height:var(--D);z-index:5;pointer-events:none}
-.stand{position:absolute;left:50%;bottom:0;width:calc(var(--D)*.86);transform:translateX(-50%);z-index:6;filter:drop-shadow(0 calc(var(--D)*.03) calc(var(--D)*.03) rgba(20,24,50,.38))}
-.plate{position:absolute;z-index:7;left:50%;bottom:calc(var(--D)*.071);transform:translateX(-50%);width:calc(var(--D)*.52);text-align:center;color:#3a2606;font-weight:700;font-size:calc(var(--D)*.036);line-height:1.12}
-.plate b{display:block;font-family:var(--fe);font-style:var(--fes,italic);font-size:calc(var(--D)*.056);font-weight:700}
-.cta{display:inline-flex;align-items:center;justify-content:center;min-height:calc(var(--u)*50);padding:0 calc(var(--u)*28);border-radius:99px;font-weight:800;font-size:calc(var(--u)*17);background:var(--btn);color:var(--btnink);box-shadow:0 8px 26px rgba(0,0,0,.24)}
-.cta:hover{filter:brightness(1.06)}
-.gfoot{position:absolute;z-index:4;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(var(--u)*12) calc(var(--u)*20) max(calc(var(--u)*14),env(safe-area-inset-bottom));color:var(--ink);font-size:calc(var(--u)*13);font-weight:600}
-.gfoot a{color:var(--ink);display:inline-block;padding:8px 0}
-.lang{display:inline-flex;gap:2px;background:rgba(20,30,60,.1);border-radius:99px;padding:3px}
-.lang a{padding:5px 11px;border-radius:99px;text-decoration:none}.lang a.on{background:var(--ink);color:#fff}
+/* header */
+header{display:flex;align-items:center;gap:14px;padding:22px clamp(20px,4vw,56px);border-bottom:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:.01em}
+.who img{width:28px;height:28px;border-radius:7px}
+.who .x{color:var(--mute);font-weight:400}
+.sp{flex:1}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:2px}
+.lang a{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;color:var(--mute)}
+.lang a.on{background:#fff;color:var(--deep)}
 .lang:empty{display:none}
-.act{position:absolute;z-index:4;text-align:center}
-.act small{display:block;margin-top:calc(var(--u)*8);font-size:calc(var(--u)*12.5);font-weight:600;color:var(--ink)}
-/* phone layout: words, globe, button on the snow */
-#gift{--D:min(76vw,43svh);--sill:27svh}
-.gtext{left:calc(var(--u)*24);right:calc(var(--u)*24);top:max(7svh,28px);text-align:center}
-.globe{left:calc(50% - var(--D)/2);bottom:calc(var(--sill)*.72)}
-.act{left:0;right:0;bottom:calc(var(--sill)*.27)}
-@media(min-width:860px){
-  #gift{--D:min(66svh,43vw);--sill:17svh}
-  .gtext{left:8vw;right:auto;width:38vw;top:17svh;text-align:left}
-  .gtext h1{font-size:calc(var(--u)*70)}.gtext p{font-size:calc(var(--u)*19);max-width:34em}.kick{font-size:calc(var(--u)*15)}
-  .globe{left:auto;right:8vw;bottom:calc(var(--sill)*.3)}
-  .act{left:8vw;right:auto;bottom:calc(var(--sill) + 17svh);text-align:left;display:flex;align-items:center;gap:18px}
-  .act small{margin:0;color:rgba(255,255,255,.8);font-size:calc(var(--u)*14)}
-  .gfoot{padding-left:8vw;padding-right:8vw}
-}
-.minis{position:absolute;z-index:8;inset:0;pointer-events:none}
-.mini{position:absolute;opacity:0;background:#fff;color:var(--ink);border-radius:14px;padding:9px 13px 10px;box-shadow:0 10px 30px rgba(10,14,40,.34);font-weight:600;font-size:12px;line-height:1.2;white-space:nowrap}
-.mini b{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--mini)}
-#flash{position:absolute;inset:0;z-index:20;background:radial-gradient(circle,#fff,var(--snow));opacity:0;pointer-events:none}
+.count{font-family:var(--mono);font-size:12px;color:var(--mute);min-width:52px;text-align:right}
+#app:not(.reading) .count{visibility:hidden}
 
-/* ── the story ── */
-#story{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s}
-#story.on{opacity:1;visibility:visible}
-.bulbs{position:absolute;z-index:9;left:0;right:0;top:0;height:calc(var(--u)*44);pointer-events:none}
-.bulbs svg{width:100%;height:100%;overflow:visible;display:block}
-.bar{position:absolute;z-index:10;left:calc(var(--u)*22);right:calc(var(--u)*14);top:calc(var(--u)*46);display:flex;align-items:center;gap:10px;font-weight:700;font-size:calc(var(--u)*13)}
-.bar img{height:calc(var(--u)*26);width:auto;border-radius:calc(var(--u)*6);display:block}
-.bar span{opacity:.86;flex:1}
-.bar button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
-.bar button:hover{background:rgba(255,255,255,.14)}
-.bar svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
-.txt{position:absolute;z-index:6;left:calc(var(--u)*22);right:calc(var(--u)*22);top:calc(var(--u)*98);visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
-.txt.on{opacity:1;visibility:visible;transition-delay:.25s}
-.txt>.k{font-weight:700;color:var(--warm);font-size:calc(var(--u)*14)}
-.txt h2{font-weight:var(--fw,800);font-size:calc(var(--u)*36);line-height:1.05;letter-spacing:-.03em;margin:calc(var(--u)*6) 0 0;text-wrap:balance}
-.txt .p{font-size:calc(var(--u)*15.5);line-height:1.46;font-weight:500;color:rgba(255,255,255,.93);margin-top:calc(var(--u)*12);text-wrap:pretty}
-.big{font-weight:var(--fw,800);font-size:calc(var(--u)*82);line-height:.98;letter-spacing:-.05em;margin-top:calc(var(--u)*6);color:var(--num)}
-.big.r{font-size:calc(var(--u)*62);white-space:nowrap}
-.big i{font-style:normal;font-size:.62em;margin-left:.08em}
-.lab{font-weight:700;font-size:calc(var(--u)*16);margin-top:calc(var(--u)*2)}
-.qs{display:grid;gap:calc(var(--u)*12);margin-top:calc(var(--u)*16)}
-.q{background:rgba(255,255,255,.96);color:var(--ink);border-radius:calc(var(--u)*16);padding:calc(var(--u)*13) calc(var(--u)*16);font-size:calc(var(--u)*15.5);line-height:1.38;font-weight:600;transform:rotate(-1.1deg);box-shadow:0 8px 24px rgba(8,12,34,.22)}
-.q+.q{transform:rotate(.9deg);margin-left:calc(var(--u)*18)}
-.q small{display:block;font-weight:600;font-size:calc(var(--u)*12);opacity:.72;margin-top:calc(var(--u)*5)}
-.rows{margin-top:calc(var(--u)*16);display:grid;gap:calc(var(--u)*11);grid-template-columns:minmax(calc(var(--u)*64),max-content) 1fr;column-gap:calc(var(--u)*12)} /* one number column for every row, as wide as the widest number (102 in Inter) */
-.row{display:grid;grid-template-columns:calc(var(--u)*64) 1fr;grid-template-columns:subgrid;grid-column:1/-1;align-items:center;gap:calc(var(--u)*12);font-size:calc(var(--u)*15);line-height:1.3;font-weight:600}
-.row b{font-size:calc(var(--u)*44);font-weight:var(--fw,800);letter-spacing:-.05em;line-height:1;color:var(--num)}
-.note{margin-top:calc(var(--u)*16);font-size:calc(var(--u)*13.5);line-height:1.42;font-weight:600;background:rgba(255,255,255,.13);border-radius:calc(var(--u)*13);padding:calc(var(--u)*11) calc(var(--u)*14)}
-.note b{color:var(--warm)}
-.ideas{margin-top:calc(var(--u)*14);display:grid;gap:calc(var(--u)*9)}
-.idea{display:grid;grid-template-columns:calc(var(--u)*46) 1fr;align-items:stretch;background:#fff;color:var(--ink);border-radius:calc(var(--u)*13);overflow:hidden;box-shadow:0 6px 18px rgba(8,12,34,.2)}
-.idea .bow{background:var(--c);display:grid;place-items:center}
-.idea .bow svg{width:62%}
-.idea div{padding:calc(var(--u)*9) calc(var(--u)*12);font-weight:700;font-size:calc(var(--u)*14.5);line-height:1.25}
-.idea small{display:block;font-size:calc(var(--u)*12.5);font-weight:700;color:var(--inkacc);margin-top:2px}
-.nums{display:grid;gap:calc(var(--u)*10);margin-top:calc(var(--u)*10)}
-.chip{display:inline-block;margin-top:calc(var(--u)*14);background:var(--btn);color:var(--btnink);border-radius:99px;padding:calc(var(--u)*7) calc(var(--u)*14);font-weight:800;font-size:calc(var(--u)*13)}
-.btns{display:grid;gap:calc(var(--u)*10);margin-top:calc(var(--u)*18);max-width:calc(var(--u)*420)}
-.btns a{display:flex;justify-content:space-between;align-items:center;min-height:calc(var(--u)*50);padding:0 calc(var(--u)*20);border-radius:99px;text-decoration:none;font-weight:800;font-size:calc(var(--u)*16);background:rgba(255,255,255,.96);color:var(--ink)}
-.btns a:first-child{background:var(--btn);color:var(--btnink)}
-.btns a:hover{filter:brightness(1.05)}
-.replay{margin-top:calc(var(--u)*10);font-weight:700;font-size:calc(var(--u)*13.5);text-decoration:underline;min-height:44px}
-.src{position:absolute;z-index:6;left:calc(var(--u)*22);right:calc(var(--u)*22);bottom:max(calc(var(--u)*16),env(safe-area-inset-bottom));color:var(--ink);font-size:calc(var(--u)*11.5);line-height:1.42;font-weight:500;visibility:hidden;opacity:0;transition:opacity .4s}
-.src.on{visibility:visible;opacity:1;transition-delay:.4s}
-.txt .rv{opacity:0;transform:translateY(14px)}
-.txt.on .rv{opacity:1;transform:none;transition:opacity .55s,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.28s + var(--i)*.13s)}
-.txt.on .q.rv{transform:rotate(-1.1deg)}.txt.on .q.rv+.q{transform:rotate(.9deg)}
-.pic{position:absolute;z-index:3;transform:translateX(120vw);transition:transform 1.25s cubic-bezier(.3,.7,.15,1);filter:drop-shadow(0 14px 26px rgba(6,10,34,.42))}
-.pic.on{transform:none}.pic.gone{transform:translateX(-120vw)}
-.pic img{display:block;width:100%}
-.pic.shot img{border-radius:calc(var(--u)*16)}
-.hang{position:absolute;z-index:3;left:0;right:0;transform:translateX(120vw);transition:transform 1.25s cubic-bezier(.3,.7,.15,1)}
-.hang.on{transform:none}.hang.gone{transform:translateX(-120vw)}
-.hang figure{position:absolute;margin:0;transform-origin:50% calc(var(--s)*-60px);animation:sway 5.2s ease-in-out infinite alternate;animation-delay:var(--dl)}
-.hang::before{content:"";position:absolute;left:-5%;right:-5%;top:calc(var(--u)*-20);height:calc(var(--u)*14);border-bottom:2px solid rgba(255,255,255,.5);border-radius:0 0 50% 50%}
-.hang figure::before{content:"";position:absolute;left:50%;bottom:100%;width:2px;height:var(--h);background:rgba(255,255,255,.5)}
-.hang img{display:block;width:100%;border-radius:calc(var(--u)*12);border:calc(var(--u)*5) solid #fff;box-shadow:0 14px 30px rgba(6,10,34,.4)}
-@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
-.tap{position:absolute;z-index:5;inset:calc(var(--u)*96) 0 0}
-.arrow{display:none}
-@media(min-width:860px){
-  .txt{left:8vw;right:auto;width:44vw;top:calc(var(--u)*128)}
-  .txt h2{font-size:calc(var(--u)*52)}.txt .p{font-size:calc(var(--u)*18);max-width:36em}.txt>.k{font-size:calc(var(--u)*16)}
-  .big{font-size:calc(var(--u)*112)}.big.r{font-size:calc(var(--u)*86)}.lab{font-size:calc(var(--u)*20)}
-  .q{font-size:calc(var(--u)*18)}.rows{grid-template-columns:minmax(calc(var(--u)*88),max-content) 1fr}.row{font-size:calc(var(--u)*18)}.row b{font-size:calc(var(--u)*58)}
-  .txt:has(.ideas){width:56vw}.ideas{gap:calc(var(--u)*10)}.idea div{font-size:calc(var(--u)*17);display:flex;justify-content:space-between;align-items:center;gap:16px}.idea small{font-size:calc(var(--u)*14.5);white-space:nowrap}
-  .note{font-size:calc(var(--u)*15)}
-  .nums{display:flex;gap:calc(var(--u)*40);width:max-content}.nums .big.r{font-size:calc(var(--u)*66)}
-  .btns{display:flex;max-width:none;width:max-content}.hang::before{left:51%}.btns a{gap:12px}
-  .rows{gap:calc(var(--u)*6)}
-  .bar{left:8vw;right:7vw;font-size:calc(var(--u)*14)}
-  .src{left:8vw;right:auto;width:52vw;font-size:max(12px,calc(var(--u)*12.5))}
-  .arrow{display:grid;place-items:center;position:absolute;z-index:11;top:46%;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14)}
-  .arrow:hover{background:rgba(255,255,255,.28)}
-  .arrow svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-  #prev{left:2vw}#next{right:2vw}
+/* stage */
+main{position:relative;flex:1;min-height:0}
+.view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s;scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+.view.on{opacity:1;visibility:visible;transition:opacity .6s}
+.wrap{min-height:100%;max-width:1240px;margin:0 auto;padding:clamp(28px,5vh,64px) clamp(20px,4vw,56px) 110px;display:flex;flex-direction:column;justify-content:center}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,80px);align-items:center}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-weight:var(--fw);font-size:clamp(40px,5.6vw,76px);line-height:1;letter-spacing:-.035em;margin:22px 0 22px;text-wrap:balance}
+.hero h1 em{font-size:1.08em}
+.lead{font-size:clamp(16px,1.35vw,19px);line-height:1.55;color:var(--soft);max-width:520px;text-wrap:pretty}
+.minis{display:flex;margin:34px 0 36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.minis div{flex:1;padding:16px 18px 16px 0}
+.minis div+div{padding-left:18px;border-left:1px solid var(--line)}
+.minis b{display:block;font-weight:600;font-size:clamp(20px,2vw,28px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.minis span{display:block;font-size:12.5px;color:var(--mute);margin-top:4px;line-height:1.35}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:99px;font-weight:600;font-size:15px;background:var(--gold);color:#17130a;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px);background:#fff}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn.ghost:hover{border-color:#fff;background:transparent}
+.year{position:relative;text-align:center}
+.yr{font-family:var(--ser);font-size:clamp(120px,17vw,250px);line-height:.85;letter-spacing:-.02em;display:flex;justify-content:center}
+.yr .g,.yr .dg i{background:linear-gradient(180deg,#fff 10%,var(--gold) 90%);background-size:100% .85em;-webkit-background-clip:text;background-clip:text;color:transparent}
+.yr .dg{display:inline-block;height:.85em;overflow:hidden;vertical-align:top}
+.yr .dg i{display:block;font-style:normal;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
+.yr.roll .dg i{transform:translateY(-50%)}
+.clock{margin-top:26px;display:grid;justify-content:center;grid-auto-flow:column;gap:clamp(14px,2vw,28px);font-family:var(--mono)}
+.clock div{text-align:center}
+.clock b{display:block;font-weight:400;font-size:clamp(26px,2.6vw,38px);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.clock span{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+.clockcap{margin-top:14px;font-size:13px;color:var(--mute)}
+
+/* slides */
+.slide{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,88px);align-items:center}
+.slide.solo{grid-template-columns:1fr;max-width:900px;width:100%;margin:0 auto}
+.yrvis{position:relative;text-align:center;flex-direction:column}.yrvis .yr{font-size:clamp(120px,15vw,220px)}
+.yrvis .clock{margin-top:22px}.yrvis .clock b{color:var(--gold)}
+body.shot .yr .dg i{transition:none}
+.no{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.1em;margin-bottom:18px}
+.slide h2{font-weight:var(--fw);font-size:clamp(32px,4.1vw,58px);line-height:1.04;letter-spacing:-.03em;margin:18px 0 0;text-wrap:balance}
+.slide h2 em{font-size:1.06em}
+.slide .p{font-size:clamp(16px,1.3vw,19px);line-height:1.6;color:var(--soft);margin-top:22px;max-width:600px;text-wrap:pretty}
+.big{display:flex;align-items:baseline;gap:14px;margin-top:26px;flex-wrap:wrap}
+.big b{font-family:var(--ser);font-weight:400;font-size:clamp(72px,9vw,132px);line-height:.9;letter-spacing:-.02em;color:#fff}
+.big b .st{color:var(--gold);font-size:.55em;margin-left:6px;vertical-align:.45em}
+.big span{font-size:15px;color:var(--mute);max-width:260px;line-height:1.4}
+.quotes{margin-top:28px;display:grid;gap:22px;max-width:640px}
+.quotes figure{border-left:1px solid var(--gold);padding-left:20px}
+.quotes blockquote{font-family:var(--ser);font-size:clamp(20px,1.9vw,26px);line-height:1.3;color:#fff}
+.quotes figcaption{font-size:12.5px;color:var(--mute);margin-top:8px;line-height:1.45}
+.rows{list-style:none;margin-top:30px;border-top:1px solid var(--line);max-width:680px}
+.rows li{display:grid;grid-template-columns:88px 1fr;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.rows b{font-family:var(--ser);font-weight:400;font-size:44px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.rows span{font-size:16.5px;line-height:1.45;color:var(--soft)}
+.note{margin-top:20px;font-size:15px;color:var(--soft);line-height:1.5;max-width:640px}
+.note b{color:#fff}
+.ideas{list-style:none;margin-top:30px;border-top:1px solid var(--line)}
+.ideas li{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)}
+.ideas .n{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.ideas .t{font-size:clamp(16px,1.45vw,20px);font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.ideas .r{font-family:var(--mono);font-size:13px;color:var(--gold);white-space:nowrap}
+.nums{display:flex;gap:clamp(24px,4vw,64px);margin-top:30px;flex-wrap:wrap}
+.nums div{border-top:1px solid var(--gold);padding-top:14px;min-width:160px}
+.nums b{display:block;font-family:var(--ser);font-weight:400;font-size:clamp(56px,6.4vw,92px);line-height:.95;letter-spacing:-.02em}
+.nums span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+.chip{display:inline-flex;margin-top:24px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:8px 14px;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);border-radius:99px;color:var(--gold)}
+.src{margin-top:30px;font-size:12px;line-height:1.5;color:rgba(255,255,255,.5);max-width:620px}
+.vis{position:relative;display:flex;justify-content:center;align-items:center;min-height:300px}
+.vis::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--glow) 40%,transparent),transparent 65%);filter:blur(10px)}
+.vis img.ph{position:relative;max-height:min(66vh,620px);max-width:100%;filter:drop-shadow(0 30px 60px rgba(0,0,0,.5))}
+.hang{position:relative;width:100%;height:min(62vh,560px)}
+.hang img{position:absolute;top:50%;height:86%;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+.hang img:nth-child(1){left:50%;transform:translate(-118%,-46%) rotate(-5deg);height:76%}
+.hang img:nth-child(2){left:50%;transform:translate(-50%,-50%);z-index:2}
+.hang img:nth-child(3){left:50%;transform:translate(18%,-46%) rotate(5deg);height:76%}
+.endbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.mid .clock{margin-top:28px}
+.mid .clock b{font-size:clamp(34px,3.6vw,52px);color:var(--gold)}
+
+/* reveal */
+.view .rv{opacity:0;transform:translateY(14px)}
+.view.on .rv{opacity:1;transform:none;transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*1ms + 120ms)}
+
+/* footer nav */
+nav.foot{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;gap:16px;padding:18px clamp(20px,4vw,56px);background:linear-gradient(0deg,var(--deep) 40%,transparent)}
+.prog{flex:1;display:flex;gap:4px}
+.prog i{flex:1;height:2px;background:rgba(255,255,255,.16);border-radius:2px;overflow:hidden;position:relative;cursor:pointer}
+.prog i.done::after,.prog i.on::after{content:"";position:absolute;inset:0;background:var(--gold)}
+.arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.24);display:grid;place-items:center;font-size:18px;transition:border-color .2s,background .2s}
+.arrow:hover{border-color:#fff}
+.arrow:disabled{opacity:.3;cursor:default}
+.skip{font-size:13px;color:var(--mute);white-space:nowrap}
+.skip:hover{color:#fff}
+#app:not(.reading) nav.foot .prog,#app:not(.reading) nav.foot .arrow{display:none}
+#app:not(.reading) nav.foot{display:none}
+
+@media(max-width:860px){
+  header{padding:16px 20px;gap:10px}.tag{display:none}
+  .hero,.slide{grid-template-columns:1fr;gap:30px}
+  .hero .year{order:-1;text-align:left}.hero .yr,.hero .clock{justify-content:flex-start}
+  .yr{font-size:30vw}
+  .clock{gap:16px;margin-top:16px}.clock b{font-size:24px}
+  .wrap{justify-content:flex-start;padding-top:28px}
+  .vis{min-height:0}.vis img.ph{max-height:44vh}
+  .hang{height:44vh}
+  .minis{margin:26px 0 28px}
+  .rows li{grid-template-columns:64px 1fr}.rows b{font-size:34px}
+  .ideas li{grid-template-columns:34px 1fr;row-gap:4px}.ideas .r{grid-column:2}
+  nav.foot{padding:12px 20px 16px}.skip{display:none}
+  .who{white-space:nowrap}.minis b{font-size:18px;white-space:nowrap}.minis div{padding-right:10px}.minis div+div{padding-left:12px}
 }
-/* ── the email GIF: 600×400, or 600×600 with ?sq ── */
-.gif #gift{--D:266px;--sill:52px}
-.gif .gfoot,.gif .act small{display:none}
-.gif .gtext{left:28px;right:auto;width:276px;top:42px;text-align:left}
-.gif .kick{font-size:13px}.gif .gtext h1{font-size:40px;margin:7px 0 11px}.gif .gtext p{font-size:14.5px;line-height:1.42}
-.gif .globe{left:auto;right:24px;bottom:14px}
-.gif .act{left:28px;right:auto;bottom:66px;text-align:left;display:block}
-.gif .cta{min-height:42px;font-size:15px;padding:0 20px}
-.gif.sq #gift{--D:318px;--sill:84px}
-.gif.sq .gtext{left:36px;right:36px;width:auto;top:26px;text-align:center}.gif.sq .gtext h1{font-size:42px;margin:4px 0 6px}
-.gif.sq .globe{left:141px;right:auto;bottom:26px}
-.gif.sq .gtext p{display:none}
-.gif.sq .act{left:auto;right:22px;bottom:16px}
-@media(prefers-reduced-motion:reduce){.layer,.pic,.hang,#moon,#sun{transition-duration:.01s}.hang figure,.bokeh i{animation:none}}
+@media(max-width:520px){.who .x{display:none}}
+@media(prefers-reduced-motion:reduce){.view .rv,.view.on .rv{transition:none;opacity:1;transform:none}}
+
+/* GIF / og stage */
+#gs{display:none}
+body.gif #app,body.gif #bg{display:none}
+body.gif #gs{display:block;position:fixed;left:0;top:0;width:600px;height:var(--gh);overflow:hidden;background:
+  radial-gradient(70% 70% at 90% 0%,color-mix(in srgb,var(--glow) 38%,transparent),transparent 70%),var(--deep)}
+#gs canvas{position:absolute;inset:0;width:100%;height:100%}
+#gs .gtop{position:absolute;left:34px;top:30px;right:34px;display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600}
+#gs .gtop img{width:24px;height:24px;border-radius:6px}
+#gs .gtop .x{color:var(--mute);font-weight:400}
+#gs .gtop .tag{margin-left:auto;font-size:10px}
+#gs .gcopy{position:absolute;left:34px;bottom:34px;width:300px}
+#gs h2{font-weight:var(--fw);font-size:36px;line-height:1.02;letter-spacing:-.03em;margin:12px 0 12px}
+#gs .kick{font-size:10px}
+#gs p{font-size:13.5px;line-height:1.45;color:var(--soft)}
+#gs .pill{display:inline-flex;margin-top:16px;height:38px;align-items:center;padding:0 18px;border-radius:99px;background:var(--gold);color:#17130a;font-weight:600;font-size:13.5px}
+#gs .gyr{position:absolute;right:30px;top:96px;text-align:center;width:230px}
+#gs .gyr .yr{font-size:104px}
+#gs .gyr .clock{margin-top:12px;gap:12px}
+#gs .gyr .clock b{font-size:22px}
+#gs .gyr .clock span{font-size:8.5px}
+body.sq #gs .gcopy{left:40px;right:40px;width:auto;bottom:40px}
+body.sq #gs h2{font-size:34px}
+body.sq #gs .gyr{left:0;right:0;width:auto;top:78px}
+body.sq #gs .gyr .yr{font-size:120px}
 </style>
 </head>
 <body>
-<div id="root">
-  <div id="sun"></div><canvas id="stars"></canvas><div id="moon"></div>
-  <div id="story" aria-live="polite">
-    <div class="layer" id="far"></div><div class="layer" id="mid"></div><div class="layer" id="near"></div>
-    <canvas id="fw"></canvas>
-    <div id="pics"></div>
-    <div class="layer" id="front"></div>
-    <canvas id="snow"></canvas>
-    <div class="bulbs" id="bulbs"></div>
-    <div class="bar"><img id="barLogo" alt=""><span id="barT"></span>
-      <button id="pause" aria-label="Pause"><svg viewBox="0 0 20 20"><path d="M7 4v12M13 4v12"/></svg></button>
-      <button id="close" aria-label="Back to the globe"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></svg></button></div>
-    <div class="tap" id="tap"></div>
-    <div id="texts"></div>
-    <button class="arrow" id="prev" aria-label="Previous card"><svg viewBox="0 0 20 20"><path d="M12 4l-6 6 6 6"/></svg></button>
-    <button class="arrow" id="next" aria-label="Next card"><svg viewBox="0 0 20 20"><path d="M8 4l6 6-6 6"/></svg></button>
-  </div>
-  <div id="gift">
-    <div class="bokeh" id="bokeh"></div>
-    <div class="sill"></div>
-    <div class="gtext"><div class="kick" id="gk"></div><h1 id="gh"></h1><p id="gp"></p></div>
-    <div class="globe" id="globe" role="button" tabindex="0">
-      <div class="ball"><svg class="town" id="town" viewBox="0 0 400 400"></svg><img class="art" id="gart" alt=""><svg class="bank" viewBox="0 0 400 400" preserveAspectRatio="none"><path d="M0 330 Q70 306 150 322 T300 318 T400 326 V400 H0Z" fill="var(--snow)"/><path d="M0 352 Q110 332 220 350 T400 344 V400 H0Z" fill="#fff"/></svg><canvas id="flakes"></canvas></div>
-      <svg class="glass" viewBox="0 0 400 400"><defs>
-        <radialGradient id="gl1" cx=".5" cy=".5" r=".5"><stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset=".94" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".62"/></radialGradient>
-        <linearGradient id="gl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        <radialGradient id="gl3" cx=".5" cy=".96" r=".6"><stop offset="0" stop-color="#0a1030" stop-opacity=".42"/><stop offset="1" stop-color="#0a1030" stop-opacity="0"/></radialGradient></defs>
-        <circle cx="200" cy="200" r="200" fill="url(#gl3)"/><circle cx="200" cy="200" r="199" fill="url(#gl1)"/>
-        <path d="M46 176 A158 158 0 0 1 150 52 Q92 96 72 186 Q58 194 46 176Z" fill="url(#gl2)"/>
-        <ellipse cx="168" cy="44" rx="15" ry="7" fill="#fff" opacity=".6" transform="rotate(-20 168 44)"/>
-        <path d="M352 226 A156 156 0 0 1 268 344" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="7" stroke-linecap="round"/></svg>
-      <svg class="stand" viewBox="0 0 344 124"><defs>
-        <linearGradient id="st1" x1="0" x2="1"><stop offset="0" stop-color="var(--base2)"/><stop offset=".22" stop-color="var(--base)"/><stop offset=".45" stop-color="var(--base1)"/><stop offset=".78" stop-color="var(--base)"/><stop offset="1" stop-color="var(--base2)"/></linearGradient>
-        <linearGradient id="st2" x1="0" x2="1"><stop offset="0" stop-color="#9c6f1e"/><stop offset=".3" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#dcab4b"/><stop offset=".8" stop-color="#fbdc8c"/><stop offset="1" stop-color="#8d6218"/></linearGradient></defs>
-        <path d="M46 14 Q172 46 298 14 L316 96 Q172 122 28 96Z" fill="url(#st1)"/>
-        <path d="M42 8 Q172 40 302 8 L305 24 Q172 56 39 24Z" fill="url(#st2)"/>
-        <path d="M20 92 Q172 120 324 92 L330 106 Q172 138 14 106Z" fill="url(#st2)"/>
-        <path d="M76 50 Q172 68 268 50 L272 90 Q172 106 72 90Z" fill="url(#st2)"/></svg>
-      <div class="plate"><b id="p1"></b><span id="p2"></span></div>
-    </div>
-    <div class="act"><button class="cta" id="open"></button><small id="os"></small></div>
-    <div class="gfoot"><span class="lang" id="lang"></span><a id="skip"></a></div>
-    <div class="minis" id="minis"></div>
-  </div>
-  <div id="flash"></div>
+<div id="bg"></div>
+<canvas class="fx" id="fx"></canvas>
+<div id="app">
+  <header>
+    <div class="who"><img src="assets/brand/appstore-icon.jpg" alt=""><span id="appname"></span><span class="x">× Adapty</span></div>
+    <div class="sp"></div>
+    <span class="tag" id="tag"></span>
+    <span class="lang" id="lang"></span>
+    <span class="count" id="count"></span>
+  </header>
+  <main id="stage"></main>
+  <nav class="foot">
+    <button class="arrow" id="prev" aria-label="Previous">←</button>
+    <div class="prog" id="prog"></div>
+    <button class="arrow" id="next" aria-label="Next">→</button>
+    <a class="skip" id="skip"></a>
+  </nav>
 </div>
-<noscript><style>#gift,#story{display:none}</style><nav id="nojs" style="position:absolute;inset:0;z-index:30;display:grid;place-content:center;gap:18px;text-align:center;font-weight:700"><a href="https://eddieatadapty.github.io/petitbambou-flow-rebuild/?view=proto">Open the prototype</a><a href="https://eddieatadapty.github.io/petitbambou-flow-rebuild/">Read the full audit</a><a href="https://calendly.com/d/cty4-37z-zqj">Book a demo</a></nav></noscript>
-<script type="application/json" id="data">{"slug": "petitbambou", "app": "Petit BamBou", "live": "https://eddieatadapty.github.io/petitbambou-flow-rebuild/", "desc": "A year of Petit BamBou reviews, your prices and five ideas for 2027, inside a snow globe. Happy New Year from Adapty.", "icon": "assets/brand/appstore-icon.jpg", "globeArt": "assets/wrapped/do-b.png", "town": "tents", "seed": 2027, "font": {"url": "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,700;1,900&display=swap", "fd": "'Lato',sans-serif", "fe": "'Lato',sans-serif", "few": "900"}, "c": {"deep": "#0f1134", "warm": "#F4B85F", "snow": "#EEF8F8", "snow2": "#CFE7E7", "ink": "#22242a", "inkacc": "#147d85", "num": "#F4B85F", "btn": "#E9C660", "btnink": "#22242a", "base": ["#147d85", "#20c2ce", "#0c5257"], "glass": ["#141640", "#413d92", "#7fd7d6"], "halo": "rgba(71,205,204,.45)", "far": "#2a2d6e", "tree": "#1d3d5a", "tree2": "#16324b", "acc": "#E9C660", "town": ["#47cdcc", "#e9c660", "#19d393", "#8c92e0", "#429dd2"], "bulbs": ["#F4B85F", "#47CDCC", "#89EAC9", "#A9AEF0"], "wraps": ["#147d85", "#413d92", "#178f6b", "#b07a1f", "#2f6fa8"]}, "sky": {"gift": ["#0d0f2e", "#232565", "#413d92"], "dusk": ["#1f2260", "#545ba4", "#e9a56f"], "night": ["#0b0d2a", "#1d2059", "#3c3f8c"], "midnight": ["#08091f", "#181a4a", "#2e3a8a"], "dawn": ["#1e2366", "#4f62a6", "#f4b85f"]}, "names": {"en": "EN", "fr": "FR"}, "t": {"en": {"bar": "Wrapped 2026", "b1": "Open the prototype", "b2": "Read the full audit", "b3": "Book a demo", "replay": "Watch it again", "gift": {"k": "To Petit BamBou, from Adapty", "h": "Happy New Year 2027, <em>in a snow globe.<\/em>", "p": "A year of your reviews, your prices and five ideas for 2027 are under the glass. Shake it before midnight.", "gifp": "A year of reviews and five ideas for 2027.", "b": "Shake the globe", "gifb": "Shake it →", "s": "11 cards, about 2 minutes", "to": "To Petit BamBou", "from": "from Adapty", "skip": "Skip to the audit", "minis": [{"n": "4.7★", "t": "from 168K ratings in France"}, {"n": "5", "t": "ideas for 2027"}, {"n": "+10–20%", "t": "purchases"}]}, "cards": [{"k": "Petit BamBou Wrapped 2026", "h": "We spent 2026 <em>breathing with you.<\/em>", "p": "We read a year of your reviews, your prices, your ads and the screens a new meditator meets first.", "hang": ["assets/wrapped/appstore-shot-1.jpg", "assets/wrapped/appstore-shot-3.jpg", "assets/wrapped/appstore-shot-5.jpg"], "ms": 7500}, {"k": "What meditators love", "bigFirst": 1, "big": "4.7", "star": 1, "lab": "from 167,869 ratings in France", "quotes": [{"q": "“Un moment pour soi qui fait du bien !”", "by": "January 2026 · our translation: “A moment for yourself that feels good!”"}, {"q": "“Cette application est très efficace pour s’endormir et pour méditer.”", "by": "December 2025 · our translation: “This app works very well for falling asleep and for meditating.”"}], "src": "French App Store, 28 December 2026. Quotes are word for word.", "ms": 12000}, {"k": "What the year said", "h": "It is <em>about calm.<\/em>", "rows": [{"n": "21", "t": "say it calms them, eases stress or helps them let go"}, {"n": "17", "t": "made it a daily habit"}, {"n": "15", "t": "use it to fall asleep or sleep better"}, {"n": "9", "t": "say it is simple, even for beginners"}], "note": "<b>What they want more of:<\/b> longer sessions, 20 minutes and up.", "src": "We read all 94 reviews of 4 and 5 stars on the French App Store, 1 Dec 2025 to 1 Dec 2026. One review can count in more than one row.", "ms": 12500}, {"k": "Where meditators arrive", "h": "Your ads ask <em>for five minutes.<\/em>", "p": "“À quand remonte votre dernier moment pour vous ?” The first screen can keep that promise, and the account can wait.", "pic": "assets/wrapped/welcome.png", "src": "Your Meta ads, running since 9 December 2026; the welcome screen, redrawn."}, {"k": "Your prices", "h": "Say what <em>the year saves.<\/em>", "p": "$79.99 a year beside $9.99 a month is 33% less; in France, 69,99 € is 42% less. Today the price shows only on a locked program.", "chip": "Idea 4 · +5–10% ARPU", "pic": "assets/wrapped/paywall-a.png", "src": "App Store price lists, US and France: yearly and monthly subscriptions.", "ms": 10000}, {"k": "Under the glass", "h": "Five ideas <em>for 2027<\/em>", "ideas": [{"t": "A first session before the account", "r": "+10–20% purchases"}, {"t": "Show the price once, right after that session", "r": "+10–15% purchases"}, {"t": "Open on the ad’s own words", "r": "+5–10% purchases"}, {"t": "Make the year’s saving impossible to miss", "r": "+5–10% ARPU"}, {"t": "On ✕, offer six months before the free version", "r": "+3–8% on the offer"}], "src": "Ranges are Adapty’s for a change of this size, not measured on Petit BamBou.", "ms": 12000}, {"k": "The biggest gift", "h": "One minute of calm, <em>before the form.<\/em>", "big": "+10–20%", "lab": "purchases", "p": "The ad had them breathing. Let the app start there.", "pic": "assets/wrapped/do-a.png", "src": "Idea 1. Adapty’s range."}, {"k": "One more idea", "h": "Six months, <em>on the first ✕.<\/em>", "p": "You already sell a half-yearly plan in the App Store: $45.99, or 41,99 € in France. Offer it once before the free version.", "chip": "Idea 5 · +3–8% on the offer", "pic": "assets/wrapped/offer.png", "src": "App Store price lists, US and France: half-yearly subscription.", "ms": 10000}, {"k": "A gift for the season", "h": "Your ad <em>already says it.<\/em>", "p": "“Faites de votre bien-être une priorité cette année.” A first session on day one is a promise kept in January.", "pic": "assets/wrapped/do-c.png", "src": "Your Meta video, running since December 2026.", "ms": 10000}, {"k": "Midnight", "h": "What 2027 <em>could look like<\/em>", "nums": [{"n": "+10–20%", "t": "purchases"}, {"n": "+5–10%", "t": "ARPU"}], "src": "The ideas overlap, so they don’t add up. Test them one at a time."}, {"k": "1 January 2027", "h": "Happy New Year 2027, <em>Petit BamBou.<\/em>", "p": "The full audit is one tap away: three first launches in your design, one per Meta ad, with all five ideas on their screens.", "end": 1, "src": "Sources: App Store (France, US, Spain), Meta Ad Library, ScreensDesign, 28 December 2026."}]}, "fr": {"bar": "Wrapped 2026", "b1": "Ouvrir le prototype", "b2": "Lire l’audit complet", "b3": "Réserver une démo", "replay": "Revoir", "gift": {"k": "Pour Petit BamBou, de la part d’Adapty", "h": "Bonne année 2027, <em>dans une boule à neige.<\/em>", "p": "Une année de vos avis, vos prix et cinq idées pour 2027 sont sous le verre. Secouez-la avant minuit.", "gifp": "Une année d’avis et cinq idées pour 2027.", "b": "Secouer la boule", "gifb": "Secouez →", "s": "11 cartes, environ 2 minutes", "to": "Pour Petit BamBou", "from": "de la part d’Adapty", "skip": "Aller à l’audit", "minis": [{"n": "4,7★", "t": "sur 168 000 notes en France"}, {"n": "5", "t": "idées pour 2027"}, {"n": "+10–20 %", "t": "d’achats"}]}, "cards": [{"k": "Petit BamBou Wrapped 2026", "h": "Nous avons passé 2026 <em>à respirer avec vous.<\/em>", "p": "Nous avons lu une année de vos avis, vos prix, vos publicités et les écrans qu’un nouveau méditant voit en premier.", "hang": ["assets/wrapped/appstore-shot-1.jpg", "assets/wrapped/appstore-shot-3.jpg", "assets/wrapped/appstore-shot-5.jpg"], "ms": 7500}, {"k": "Ce que les méditants aiment", "bigFirst": 1, "big": "4,7", "star": 1, "lab": "sur 167 869 notes en France", "quotes": [{"q": "« Un moment pour soi qui fait du bien ! »", "by": "janvier 2026"}, {"q": "« Cette application est très efficace pour s’endormir et pour méditer. »", "by": "décembre 2025"}], "src": "App Store France, 28 décembre 2026. Citations mot pour mot.", "ms": 12000}, {"k": "Ce qu’a dit l’année", "h": "Tout tourne <em>autour du calme.<\/em>", "rows": [{"n": "21", "t": "disent qu’elle les apaise, réduit le stress ou aide à lâcher prise"}, {"n": "17", "t": "en ont fait un rituel quotidien"}, {"n": "15", "t": "s’en servent pour s’endormir ou mieux dormir"}, {"n": "9", "t": "la trouvent simple, même pour débuter"}], "note": "<b>Ce qu’ils voudraient en plus :<\/b> des séances plus longues, 20 minutes et plus.", "src": "Nous avons lu les 94 avis de 4 et 5 étoiles de l’App Store France, du 1er déc. 2025 au 1er déc. 2026. Un avis peut compter dans plusieurs lignes.", "ms": 12500}, {"k": "Là où arrivent les méditants", "h": "Vos publicités demandent <em>cinq minutes.<\/em>", "p": "« À quand remonte votre dernier moment pour vous ? » Le premier écran peut tenir cette promesse, et le compte peut attendre.", "pic": "assets/wrapped/welcome.png", "src": "Vos publicités Meta, en ligne depuis le 9 décembre 2026 ; l’écran d’accueil, redessiné."}, {"k": "Vos prix", "h": "Dites ce que <em>l’année fait gagner.<\/em>", "p": "En France, 69,99 € par an coûtent 42 % de moins que 9,99 € par mois ; aux États-Unis, 79,99 $ font 33 % de moins. Aujourd’hui, le prix n’apparaît que sur un programme verrouillé.", "chip": "Idée 4 · +5–10 % d’ARPU", "pic": "assets/wrapped/paywall-a.png", "src": "Listes de prix de l’App Store, France et États-Unis : abonnements annuel et mensuel.", "ms": 10000}, {"k": "Sous le verre", "h": "Cinq idées <em>pour 2027<\/em>", "ideas": [{"t": "Une première séance avant le compte", "r": "+10–20 % d’achats"}, {"t": "Montrer le prix une fois, juste après cette séance", "r": "+10–15 % d’achats"}, {"t": "Ouvrir sur les mots de la publicité", "r": "+5–10 % d’achats"}, {"t": "Rendre l’économie de l’année impossible à manquer", "r": "+5–10 % d’ARPU"}, {"t": "Sur ✕, proposer six mois avant la version gratuite", "r": "+3–8 % sur l’offre"}], "src": "Les fourchettes sont celles d’Adapty pour un changement de cette taille, pas mesurées sur Petit BamBou.", "ms": 12000}, {"k": "Le plus beau cadeau", "h": "Une minute de calme, <em>avant le formulaire.<\/em>", "big": "+10–20 %", "lab": "d’achats", "p": "La publicité les a fait respirer. Que l’application commence là.", "pic": "assets/wrapped/do-a.png", "src": "Idée 1. Fourchette Adapty."}, {"k": "Encore une idée", "h": "Six mois, <em>au premier ✕.<\/em>", "p": "Vous vendez déjà un abonnement semestriel sur l’App Store : 41,99 € en France, 45,99 $ aux États-Unis. Proposez-le une fois avant la version gratuite.", "chip": "Idée 5 · +3–8 % sur l’offre", "pic": "assets/wrapped/offer.png", "src": "Listes de prix de l’App Store, France et États-Unis : abonnement semestriel.", "ms": 10000}, {"k": "Un cadeau de saison", "h": "Votre publicité <em>le dit déjà.<\/em>", "p": "« Faites de votre bien-être une priorité cette année. » Une première séance dès le premier jour, c’est une promesse tenue en janvier.", "pic": "assets/wrapped/do-c.png", "src": "Votre vidéo Meta, en ligne depuis décembre 2026.", "ms": 10000}, {"k": "Minuit", "h": "À quoi 2027 <em>pourrait ressembler<\/em>", "nums": [{"n": "+10–20 %", "t": "d’achats"}, {"n": "+5–10 %", "t": "d’ARPU"}], "src": "Les idées se recoupent, elles ne s’additionnent pas. Testez-les une à une."}, {"k": "1er janvier 2027", "h": "Bonne année 2027, <em>Petit BamBou !<\/em>", "p": "L’audit complet est à un geste : trois premiers lancements dans votre design, un par publicité Meta, avec les cinq idées sur leurs écrans.", "end": 1, "src": "Sources : App Store (France, États-Unis, Espagne), Meta Ad Library, ScreensDesign, 28 décembre 2026. Traduction française de notre part."}]}}, "demo": "https://calendly.com/d/cty4-37z-zqj"}</script>
+<noscript><p style="position:fixed;bottom:20px;left:20px;z-index:9"><a href="https://eddieatadapty.github.io/petitbambou-flow-rebuild/?view=proto">Open the prototype</a> · <a href="https://eddieatadapty.github.io/petitbambou-flow-rebuild/">Read the full audit</a> · <a href="https://calendly.com/d/cty4-37z-zqj">Book a demo</a></p></noscript>
+<div id="gs" aria-hidden="true">
+  <canvas id="gfx"></canvas>
+  <div class="gtop"><img src="assets/brand/appstore-icon.jpg" alt=""><span id="gname"></span><span class="x">× Adapty</span><span class="tag" id="gtag"></span></div>
+  <div class="gyr"><div class="yr"><span class="g">2027</span></div><div class="clock" id="gclock"></div></div>
+  <div class="gcopy"><div class="kick" id="gkick"></div><h2 id="gh"></h2><p id="gp"></p><span class="pill" id="gb"></span></div>
+</div>
+<script id="data" type="application/json">{"slug": "petitbambou", "app": "Petit BamBou", "live": "https://eddieatadapty.github.io/petitbambou-flow-rebuild/", "desc": "Petit BamBou: a year of reviews, your prices and five ideas for 2027. Happy New Year from Adapty.", "icon": "assets/brand/appstore-icon.jpg", "globeArt": "assets/wrapped/do-b.png", "town": "tents", "seed": 2027, "font": {"url": "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,700;1,900&display=swap", "fd": "'Lato',sans-serif", "fe": "'Lato',sans-serif", "few": "900"}, "c": {"deep": "#0f1134", "warm": "#F4B85F", "snow": "#EEF8F8", "snow2": "#CFE7E7", "ink": "#22242a", "inkacc": "#147d85", "num": "#F4B85F", "btn": "#E9C660", "btnink": "#22242a", "base": ["#147d85", "#20c2ce", "#0c5257"], "glass": ["#141640", "#413d92", "#7fd7d6"], "halo": "rgba(71,205,204,.45)", "far": "#2a2d6e", "tree": "#1d3d5a", "tree2": "#16324b", "acc": "#E9C660", "town": ["#47cdcc", "#e9c660", "#19d393", "#8c92e0", "#429dd2"], "bulbs": ["#F4B85F", "#47CDCC", "#89EAC9", "#A9AEF0"], "wraps": ["#147d85", "#413d92", "#178f6b", "#b07a1f", "#2f6fa8"], "glow": "#147d85"}, "sky": {"gift": ["#0d0f2e", "#232565", "#413d92"], "dusk": ["#1f2260", "#545ba4", "#e9a56f"], "night": ["#0b0d2a", "#1d2059", "#3c3f8c"], "midnight": ["#08091f", "#181a4a", "#2e3a8a"], "dawn": ["#1e2366", "#4f62a6", "#f4b85f"]}, "names": {"en": "EN", "fr": "FR"}, "t": {"en": {"bar": "Wrapped 2026", "b1": "Open the prototype", "b2": "Read the full audit", "b3": "Book a demo", "replay": "Watch it again", "gift": {"k": "Happy New Year 2027 · from Adapty", "h": "Your year in review, <em>and the one ahead.<\/em>", "p": "A year of your reviews, your prices and five ideas for 2027, read from your App Store pages and your ads.", "gifp": "Five ideas for 2027, from your own reviews and screens.", "b": "Read your year", "gifb": "Read your year →", "s": "11 pages, about two minutes", "to": "To Petit BamBou", "from": "from Adapty", "skip": "Skip to the audit", "minis": [{"n": "4.7★", "t": "from 168K ratings in France"}, {"n": "5", "t": "ideas for 2027"}, {"n": "+10–20%", "t": "purchases"}], "gifh": "Your year in review, <em>and the one ahead.<\/em>"}, "cards": [{"k": "Your 2026 in review", "h": "We spent 2026 <em>breathing with you.<\/em>", "p": "We read a year of your reviews, your prices, your ads and the screens a new meditator meets first.", "hang": ["assets/wrapped/appstore-shot-1.jpg", "assets/wrapped/appstore-shot-3.jpg", "assets/wrapped/appstore-shot-5.jpg"], "ms": 7500}, {"k": "What meditators love", "bigFirst": 1, "big": "4.7", "star": 1, "lab": "from 167,869 ratings in France", "quotes": [{"q": "“Un moment pour soi qui fait du bien !”", "by": "January 2026 · our translation: “A moment for yourself that feels good!”"}, {"q": "“Cette application est très efficace pour s’endormir et pour méditer.”", "by": "December 2025 · our translation: “This app works very well for falling asleep and for meditating.”"}], "src": "French App Store, 28 December 2026. Quotes are word for word.", "ms": 12000}, {"k": "What the year said", "h": "It is <em>about calm.<\/em>", "rows": [{"n": "21", "t": "say it calms them, eases stress or helps them let go"}, {"n": "17", "t": "made it a daily habit"}, {"n": "15", "t": "use it to fall asleep or sleep better"}, {"n": "9", "t": "say it is simple, even for beginners"}], "note": "<b>What they want more of:<\/b> longer sessions, 20 minutes and up.", "src": "We read all 94 reviews of 4 and 5 stars on the French App Store, 1 Dec 2025 to 1 Dec 2026. One review can count in more than one row.", "ms": 12500}, {"k": "Where meditators arrive", "h": "Your ads ask <em>for five minutes.<\/em>", "p": "“À quand remonte votre dernier moment pour vous ?” The first screen can keep that promise, and the account can wait.", "pic": "assets/wrapped/welcome.png", "src": "Your Meta ads, running since 9 December 2026; the welcome screen, redrawn."}, {"k": "Your prices", "h": "Say what <em>the year saves.<\/em>", "p": "$79.99 a year beside $9.99 a month is 33% less; in France, 69,99 € is 42% less. Today the price shows only on a locked program.", "chip": "Idea 4 · +5–10% ARPU", "pic": "assets/wrapped/paywall-a.png", "src": "App Store price lists, US and France: yearly and monthly subscriptions.", "ms": 10000}, {"k": "The year ahead", "h": "Five ideas <em>for 2027<\/em>", "ideas": [{"t": "A first session before the account", "r": "+10–20% purchases"}, {"t": "Show the price once, right after that session", "r": "+10–15% purchases"}, {"t": "Open on the ad’s own words", "r": "+5–10% purchases"}, {"t": "Make the year’s saving impossible to miss", "r": "+5–10% ARPU"}, {"t": "On ✕, offer six months before the free version", "r": "+3–8% on the offer"}], "src": "Ranges are Adapty’s for a change of this size, not measured on Petit BamBou.", "ms": 12000}, {"k": "The biggest opportunity", "h": "One minute of calm, <em>before the form.<\/em>", "big": "+10–20%", "lab": "purchases", "p": "The ad had them breathing. Let the app start there.", "pic": "assets/wrapped/do-a.png", "src": "Idea 1. Adapty’s range."}, {"k": "One more idea", "h": "Six months, <em>on the first ✕.<\/em>", "p": "You already sell a half-yearly plan in the App Store: $45.99, or 41,99 € in France. Offer it once before the free version.", "chip": "Idea 5 · +3–8% on the offer", "pic": "assets/wrapped/offer.png", "src": "App Store price lists, US and France: half-yearly subscription.", "ms": 10000}, {"k": "The season", "h": "Your ad <em>already says it.<\/em>", "p": "“Faites de votre bien-être une priorité cette année.” A first session on day one is a promise kept in January.", "pic": "assets/wrapped/do-c.png", "src": "Your Meta video, running since December 2026.", "ms": 10000}, {"k": "Midnight", "h": "What 2027 <em>could look like<\/em>", "nums": [{"n": "+10–20%", "t": "purchases"}, {"n": "+5–10%", "t": "ARPU"}], "src": "The ideas overlap, so they don’t add up. Test them one at a time.", "mid": 1}, {"k": "1 January 2027", "h": "Happy New Year 2027, <em>Petit BamBou.<\/em>", "p": "The full audit is one tap away: three first launches in your design, one per Meta ad, with all five ideas on their screens.", "end": 1, "src": "Sources: App Store (France, US, Spain), Meta Ad Library, ScreensDesign, 28 December 2026."}]}, "fr": {"bar": "Wrapped 2026", "b1": "Ouvrir le prototype", "b2": "Lire l’audit complet", "b3": "Réserver une démo", "replay": "Revoir", "gift": {"k": "Bonne année 2027 · de la part d’Adapty", "h": "Votre année en revue, <em>et celle qui vient.<\/em>", "p": "Une année de vos avis, vos prix et cinq idées pour 2027, lus sur vos pages App Store et dans vos publicités.", "gifp": "Cinq idées pour 2027, tirées de vos avis et de vos écrans.", "b": "Lire votre année", "gifb": "Lire votre année →", "s": "11 cartes, environ 2 minutes", "to": "Pour Petit BamBou", "from": "de la part d’Adapty", "skip": "Aller à l’audit", "minis": [{"n": "4,7★", "t": "sur 168 000 notes en France"}, {"n": "5", "t": "idées pour 2027"}, {"n": "+10–20 %", "t": "d’achats"}], "gifh": "Votre année en revue, <em>et celle qui vient.<\/em>"}, "cards": [{"k": "Votre 2026 en revue", "h": "Nous avons passé 2026 <em>à respirer avec vous.<\/em>", "p": "Nous avons lu une année de vos avis, vos prix, vos publicités et les écrans qu’un nouveau méditant voit en premier.", "hang": ["assets/wrapped/appstore-shot-1.jpg", "assets/wrapped/appstore-shot-3.jpg", "assets/wrapped/appstore-shot-5.jpg"], "ms": 7500}, {"k": "Ce que les méditants aiment", "bigFirst": 1, "big": "4,7", "star": 1, "lab": "sur 167 869 notes en France", "quotes": [{"q": "« Un moment pour soi qui fait du bien ! »", "by": "janvier 2026"}, {"q": "« Cette application est très efficace pour s’endormir et pour méditer. »", "by": "décembre 2025"}], "src": "App Store France, 28 décembre 2026. Citations mot pour mot.", "ms": 12000}, {"k": "Ce qu’a dit l’année", "h": "Tout tourne <em>autour du calme.<\/em>", "rows": [{"n": "21", "t": "disent qu’elle les apaise, réduit le stress ou aide à lâcher prise"}, {"n": "17", "t": "en ont fait un rituel quotidien"}, {"n": "15", "t": "s’en servent pour s’endormir ou mieux dormir"}, {"n": "9", "t": "la trouvent simple, même pour débuter"}], "note": "<b>Ce qu’ils voudraient en plus :<\/b> des séances plus longues, 20 minutes et plus.", "src": "Nous avons lu les 94 avis de 4 et 5 étoiles de l’App Store France, du 1er déc. 2025 au 1er déc. 2026. Un avis peut compter dans plusieurs lignes.", "ms": 12500}, {"k": "Là où arrivent les méditants", "h": "Vos publicités demandent <em>cinq minutes.<\/em>", "p": "« À quand remonte votre dernier moment pour vous ? » Le premier écran peut tenir cette promesse, et le compte peut attendre.", "pic": "assets/wrapped/welcome.png", "src": "Vos publicités Meta, en ligne depuis le 9 décembre 2026 ; l’écran d’accueil, redessiné."}, {"k": "Vos prix", "h": "Dites ce que <em>l’année fait gagner.<\/em>", "p": "En France, 69,99 € par an coûtent 42 % de moins que 9,99 € par mois ; aux États-Unis, 79,99 $ font 33 % de moins. Aujourd’hui, le prix n’apparaît que sur un programme verrouillé.", "chip": "Idée 4 · +5–10 % d’ARPU", "pic": "assets/wrapped/paywall-a.png", "src": "Listes de prix de l’App Store, France et États-Unis : abonnements annuel et mensuel.", "ms": 10000}, {"k": "L’année qui vient", "h": "Cinq idées <em>pour 2027<\/em>", "ideas": [{"t": "Une première séance avant le compte", "r": "+10–20 % d’achats"}, {"t": "Montrer le prix une fois, juste après cette séance", "r": "+10–15 % d’achats"}, {"t": "Ouvrir sur les mots de la publicité", "r": "+5–10 % d’achats"}, {"t": "Rendre l’économie de l’année impossible à manquer", "r": "+5–10 % d’ARPU"}, {"t": "Sur ✕, proposer six mois avant la version gratuite", "r": "+3–8 % sur l’offre"}], "src": "Les fourchettes sont celles d’Adapty pour un changement de cette taille, pas mesurées sur Petit BamBou.", "ms": 12000}, {"k": "La plus grande opportunité", "h": "Une minute de calme, <em>avant le formulaire.<\/em>", "big": "+10–20 %", "lab": "d’achats", "p": "La publicité les a fait respirer. Que l’application commence là.", "pic": "assets/wrapped/do-a.png", "src": "Idée 1. Fourchette Adapty."}, {"k": "Encore une idée", "h": "Six mois, <em>au premier ✕.<\/em>", "p": "Vous vendez déjà un abonnement semestriel sur l’App Store : 41,99 € en France, 45,99 $ aux États-Unis. Proposez-le une fois avant la version gratuite.", "chip": "Idée 5 · +3–8 % sur l’offre", "pic": "assets/wrapped/offer.png", "src": "Listes de prix de l’App Store, France et États-Unis : abonnement semestriel.", "ms": 10000}, {"k": "La saison", "h": "Votre publicité <em>le dit déjà.<\/em>", "p": "« Faites de votre bien-être une priorité cette année. » Une première séance dès le premier jour, c’est une promesse tenue en janvier.", "pic": "assets/wrapped/do-c.png", "src": "Votre vidéo Meta, en ligne depuis décembre 2026.", "ms": 10000}, {"k": "Minuit", "h": "À quoi 2027 <em>pourrait ressembler<\/em>", "nums": [{"n": "+10–20 %", "t": "d’achats"}, {"n": "+5–10 %", "t": "d’ARPU"}], "src": "Les idées se recoupent, elles ne s’additionnent pas. Testez-les une à une.", "mid": 1}, {"k": "1er janvier 2027", "h": "Bonne année 2027, <em>Petit BamBou !<\/em>", "p": "L’audit complet est à un geste : trois premiers lancements dans votre design, un par publicité Meta, avec les cinq idées sur leurs écrans.", "end": 1, "src": "Sources : App Store (France, États-Unis, Espagne), Meta Ad Library, ScreensDesign, 28 décembre 2026. Traduction française de notre part."}]}}, "demo": "https://calendly.com/d/cty4-37z-zqj"}</script>
 <script>
 (() => {
 const D = JSON.parse(document.getElementById('data').textContent);
-const Q = new URLSearchParams(location.search), $ = s => document.querySelector(s);
-const langs = Object.keys(D.t), L = langs.includes(Q.get('lang')) ? Q.get('lang') : langs[0], T = D.t[L];
-document.documentElement.lang = (D.htmlLang || {})[L] || {zh:'zh-Hant'}[L] || L; /* htmlLang: {zh:'zh-Hans'} for Simplified */
-const GIF = Q.has('gif'), SQ = Q.has('sq'), RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const root = $('#root'), C = D.c, N = T.cards.length;
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s);
+const langs = Object.keys(D.t), L = langs.includes(Q.get('lang')) ? Q.get('lang') : langs[0], T = D.t[L], G = T.gift;
+document.documentElement.lang = L;
 const link = p => { const q = [p, L !== langs[0] ? 'lang=' + L : ''].filter(Boolean).join('&'); return D.live + (q ? '?' + q : ''); };
-const TAU = Math.PI * 2, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), ease = x => x * x * (3 - 2 * x);
-const rng = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
-const wide = () => innerWidth >= 860;
+const UI = Object.assign({en:{start:'Read your year',skip:'Skip to the audit',until:'until 2027',d:'days',h:'hrs',m:'min',s:'sec',b1:'Open the prototype',b2:'Read the full audit',b3:'Book a demo',again:'From the top',now:'Happy New Year. 2027 is here.',tag:'Happy New Year 2027'},
+  fr:{start:'Lire votre année',skip:'Aller à l’audit',until:'avant 2027',d:'jours',h:'h',m:'min',s:'s',b1:'Ouvrir le prototype',b2:'Lire l’audit complet',b3:'Réserver une démo',again:'Revoir depuis le début',now:'Bonne année. 2027 est là.',tag:'Bonne année 2027'}}, D.ui || {});
+const U = Object.assign({}, UI.en, UI[L] || {}, G.ui || {});
+const esc = s => String(s ?? '');
+const pad = n => String(n).padStart(2, '0');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches || Q.has('shot');
+if (Q.has('shot')) document.body.classList.add('shot');
 
-/* ── each app's own little town. (x = left, y = ground line, h = height) → svg ── */
-const W1 = C.warm, SN = C.snow;
-const win = (x, y, w, h, on) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(w, h) * .14}" fill="${on ? W1 : 'rgba(10,14,40,.34)'}"/>`;
-const cap = (x, y, w, t) => `<path d="M${x - 3} ${y + t} Q${x - 4} ${y - t * .7} ${x + w * .22} ${y - t * .35} Q${x + w * .5} ${y - t * 1.25} ${x + w * .78} ${y - t * .35} Q${x + w + 4} ${y - t * .7} ${x + w + 3} ${y + t} Q${x + w * .82} ${y + t * .3} ${x + w * .66} ${y + t * 1.3} Q${x + w * .5} ${y + t * .3} ${x + w * .34} ${y + t * 1.1} Q${x + w * .16} ${y + t * .3} ${x - 3} ${y + t}Z" fill="${SN}"/>`;
-const gable = (x, y, w, rh, t) => `<path d="M${x - 7} ${y + 5} L${x + w / 2} ${y - rh - 6} L${x + w + 7} ${y + 5} L${x + w - 4} ${y + 3} L${x + w * .75} ${y - rh * .42 + t} L${x + w / 2} ${y - rh + t * 1.3} L${x + w * .28} ${y - rh * .42 + t * .7} L${x + 4} ${y + 3}Z" fill="${SN}" stroke="${SN}" stroke-width="5" stroke-linejoin="round"/>`;
-const TOWN = {
-  candles(x, y, h, r, i) { const w = h * (.3 + r() * .12), c = C.town[i % C.town.length], b = h * .78, m = x + w / 2; let s = `<path d="M${m} ${y - h} V${y}" stroke="${c}" stroke-width="${w * .09}" stroke-linecap="round"/><circle cx="${m}" cy="${y - h}" r="${w * .1}" fill="${W1}"/><rect x="${x}" y="${y - b}" width="${w}" height="${b}" rx="${w * .1}" fill="${c}"/>`;
-    const n = 3, g = w / (n * 1.7 + .7), rows = Math.floor(b / (g * 2)) - 1; for (let a = 0; a < rows; a++) for (let k = 0; k < n; k++) s += win(x + g * .7 + k * g * 1.7, y - b + g * 1.7 + a * g * 2, g, g * 1.2, r() > .42);
-    return [s + cap(x, y - b, w, w * .13), w]; },
-  kennels(x, y, h, r, i) { const w = h * .92, c = C.town[i % C.town.length], b = h * .56, m = x + w / 2; const bone = `<g transform="translate(${m} ${y - b - h * .1}) scale(${h / 190})" fill="${SN}"><rect x="-17" y="-5" width="34" height="10"/><circle cx="-18" cy="-6" r="8"/><circle cx="-18" cy="6" r="8"/><circle cx="18" cy="-6" r="8"/><circle cx="18" cy="6" r="8"/></g>`;
-    return [`<path d="M${x} ${y} V${y - b} L${m} ${y - h} L${x + w} ${y - b} V${y}Z" fill="${c}"/><path d="M${m - w * .23} ${y} V${y - b * .48} A${w * .23} ${w * .23} 0 0 1 ${m + w * .23} ${y - b * .48} V${y}Z" fill="${r() > .3 ? W1 : 'rgba(10,14,40,.45)'}"/>${bone}${gable(x, y - b, w, h - b, h * .05)}`, w]; },
-  books(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 1) { const w = h * .86, b = h * .58, m = x + w / 2; /* a cottage with an open book for a roof */
-      return [`<rect x="${x + w * .1}" y="${y - b}" width="${w * .8}" height="${b}" fill="${c}"/><path d="M${x - w * .08} ${y - b * .92} L${m} ${y - h} L${x + w * 1.08} ${y - b * .92} L${x + w * 1.04} ${y - b * .8} L${m} ${y - h * .86} L${x - w * .04} ${y - b * .8}Z" fill="${SN}"/><path d="M${x - w * .1} ${y - b * .96} L${m} ${y - h * 1.05} L${x + w * 1.1} ${y - b * .96}" fill="none" stroke="${C.acc}" stroke-width="${h * .035}" stroke-linejoin="round" stroke-linecap="round"/>${win(m - w * .27, y - b * .66, w * .2, w * .22, r() > .2)}${win(m + w * .07, y - b * .66, w * .2, w * .22, r() > .4)}<path d="M${m - w * .09} ${y} v${-b * .3} a${w * .09} ${w * .09} 0 0 1 ${w * .18} 0 V${y}Z" fill="${W1}"/>`, w]; }
-    const w = h * (.24 + r() * .08); return [`<rect x="${x}" y="${y - h}" width="${w}" height="${h}" rx="${w * .1}" fill="${c}"/><path d="M${x} ${y - h * .86} h${w} M${x} ${y - h * .81} h${w} M${x} ${y - h * .12} h${w}" stroke="${W1}" stroke-width="${w * .05}"/>${win(x + w * .28, y - h * .7, w * .44, w * .5, r() > .3)}${win(x + w * .28, y - h * .5, w * .44, w * .5, r() > .5)}${win(x + w * .28, y - h * .3, w * .44, w * .5, r() > .2)}${cap(x, y - h, w, w * .14)}`, w]; },
-  huts(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 2) { const w = h * .62, m = x + w * .45; /* a tip-up by an ice hole, flag up: a bite */
-      return [`<ellipse cx="${m}" cy="${y - h * .02}" rx="${w * .34}" ry="${h * .06}" fill="${C.deep}" opacity=".75"/><path d="M${m} ${y - h * .02} V${y - h * .78}" stroke="${SN}" stroke-width="${h * .03}" stroke-linecap="round"/><path d="M${m} ${y - h * .78} l${w * .42} ${h * .1} l${-w * .42} ${h * .1}Z" fill="${C.acc}"/><path d="M${m - w * .3} ${y - h * .04} L${m + w * .3} ${y - h * .04}" stroke="${SN}" stroke-width="${h * .03}" stroke-linecap="round"/>`, w]; }
-    const w = h * (.78 + r() * .14), hl = h * .8, hr = h * .6; /* an ice-fishing shanty: shed roof, stovepipe, lit window */
-    return [`<path d="M${x + w * .72} ${y - hr} V${y - h * 1.02}" stroke="${C.deep}" stroke-width="${w * .08}"/><path d="M${x + w * .66} ${y - h * 1.04} h${w * .12}" stroke="${C.deep}" stroke-width="${w * .05}" stroke-linecap="round"/><circle cx="${x + w * .8}" cy="${y - h * 1.14}" r="${h * .045}" fill="${SN}" opacity=".5"/><circle cx="${x + w * .88}" cy="${y - h * 1.24}" r="${h * .035}" fill="${SN}" opacity=".35"/><path d="M${x} ${y} L${x} ${y - hl} L${x + w} ${y - hr} L${x + w} ${y}Z" fill="${c}"/>${win(x + w * .14, y - hl * .66, w * .28, w * .24, r() > .2)}<path d="M${x + w * .56} ${y} v${-hr * .64} h${w * .26} V${y}Z" fill="${r() > .5 ? W1 : 'rgba(10,14,40,.4)'}"/><path d="M${x - 6} ${y - hl - 3} L${x + w + 6} ${y - hr + 1}" stroke="${SN}" stroke-width="${h * .09}" stroke-linecap="round"/>`, w]; },
-  tents(x, y, h, r, i) { const w = h * 1.25, c = C.town[i % C.town.length], m = x + w / 2; return [`<path d="M${m} ${y - h} v${-h * .2}" stroke="${SN}" stroke-width="${h * .025}"/><path d="M${m} ${y - h * 1.2} l${h * .24} ${h * .075} l${-h * .24} ${h * .075}Z" fill="${C.acc}"/><path d="M${x} ${y} Q${m - w * .16} ${y - h * .5} ${m} ${y - h} Q${m + w * .16} ${y - h * .5} ${x + w} ${y}Z" fill="${c}"/><path d="M${m - w * .16} ${y} Q${m - w * .05} ${y - h * .4} ${m} ${y - h * .7} Q${m + w * .05} ${y - h * .4} ${m + w * .16} ${y}Z" fill="${W1}"/><path d="M${m - w * .1} ${y - h * .66} Q${m - w * .03} ${y - h * .85} ${m} ${y - h - 4} Q${m + w * .03} ${y - h * .85} ${m + w * .1} ${y - h * .66} Q${m + w * .05} ${y - h * .75} ${m} ${y - h * .66} Q${m - w * .05} ${y - h * .77} ${m - w * .1} ${y - h * .66}Z" fill="${SN}"/>`, w]; },
-  speakers(x, y, h, r, i) { const c = C.town[i % C.town.length]; /* unMix: speaker cabinets, level-meter towers and a little studio */
-    if (i % 3 === 0) { const w = h * .62, b = h * .92, m = x + w / 2, R = w * .3; return [`<rect x="${x}" y="${y - b}" width="${w}" height="${b}" rx="${w * .1}" fill="${c}"/><circle cx="${m}" cy="${y - b * .3}" r="${R}" fill="rgba(10,14,40,.4)"/><circle cx="${m}" cy="${y - b * .3}" r="${R * .78}" fill="none" stroke="${W1}" stroke-width="${w * .035}"/><circle cx="${m}" cy="${y - b * .3}" r="${R * .22}" fill="${W1}"/><circle cx="${m}" cy="${y - b * .72}" r="${R * .45}" fill="rgba(10,14,40,.4)"/><circle cx="${m}" cy="${y - b * .72}" r="${R * .18}" fill="${r() > .3 ? W1 : SN}"/>${cap(x, y - b, w, w * .12)}`, w]; }
-    if (i % 3 === 1) { const bw = h * .17, gap = bw * .22; let s = '', X = x; const hs = [.62 + r() * .2, .9 + r() * .1, .5 + r() * .25, .75 + r() * .2];
-      hs.forEach((k, j) => { const bh = h * k, cc = C.town[(i + j) % C.town.length]; s += `<rect x="${X}" y="${y - bh}" width="${bw}" height="${bh}" rx="${bw * .14}" fill="${cc}"/>`; const n = Math.floor(bh / (bw * .62)) - 1; for (let a = 0; a < n; a++) s += win(X + bw * .2, y - bh + bw * .4 + a * bw * .62, bw * .6, bw * .4, a >= n - Math.ceil(n * (.45 + r() * .4))); s += cap(X, y - bh, bw, bw * .16); X += bw + gap; });
-      return [s, X - x - gap]; }
-    const w = h * .86, b = h * .58, m = x + w / 2; return [`<path d="M${x} ${y} V${y - b} L${m} ${y - h} L${x + w} ${y - b} V${y}Z" fill="${c}"/><circle cx="${m}" cy="${y - b * .62}" r="${w * .17}" fill="${r() > .25 ? W1 : 'rgba(10,14,40,.4)'}"/><path d="M${m - w * .1} ${y - b * .62} q${w * .05} ${-w * .09} ${w * .1} 0 t${w * .1} 0" fill="none" stroke="${c}" stroke-width="${w * .03}" stroke-linecap="round"/><path d="M${m - w * .09} ${y} v${-b * .3} h${w * .18} V${y}" fill="${W1}"/>${gable(x, y - b, w, h - b, h * .05)}`, w]; },
-  screens(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 1) { const w = h * 1.02, b = h * .6, m = x + w / 2, sh = h * .17; /* a little cinema: marquee with bulbs, lit doors */
-      let s = `<rect x="${x + w * .06}" y="${y - b}" width="${w * .88}" height="${b}" fill="${c}"/><path d="M${x + w * .02} ${y - b} L${m} ${y - h} L${x + w * .98} ${y - b}Z" fill="${C.deep}"/>${gable(x + w * .02, y - b, w * .96, h - b, h * .05)}<rect x="${x - w * .02}" y="${y - b - sh * .2}" width="${w * 1.04}" height="${sh}" rx="${sh * .2}" fill="${C.deep}"/>`;
-      for (let k = 0; k < 9; k++) s += `<circle cx="${x + w * .04 + k * w * .115}" cy="${y - b + sh * .3}" r="${h * .016}" fill="${k % 2 ? W1 : C.acc}"/>`;
-      return [s + `<path d="M${m - w * .2} ${y} V${y - b * .5} H${m + w * .2} V${y}Z" fill="${W1}"/><path d="M${m} ${y} V${y - b * .5}" stroke="${c}" stroke-width="${h * .02}"/>${win(x + w * .12, y - b * .62, w * .14, w * .14, r() > .3)}${win(x + w * .74, y - b * .62, w * .14, w * .14, r() > .3)}`, w]; }
-    const w = h * (.44 + r() * .08), p = w * .1, rx = w * .18; /* a tall phone standing like a tower: a short drama playing on its screen */
-    const on = r() > .25, sy = y - h + p * 1.6, sh2 = h - p * 3.2, cx = x + w / 2, cy = sy + sh2 * .48, t = w * .16;
-    return [`<rect x="${x}" y="${y - h}" width="${w}" height="${h}" rx="${rx}" fill="${c}"/><rect x="${x + p}" y="${sy}" width="${w - p * 2}" height="${sh2}" rx="${rx * .6}" fill="${on ? W1 : 'rgba(10,14,40,.45)'}"/>${on ? `<path d="M${cx - t * .45} ${cy - t * .6} L${cx + t * .65} ${cy} L${cx - t * .45} ${cy + t * .6}Z" fill="${c}"/><rect x="${x + p * 2}" y="${sy + sh2 * .84}" width="${(w - p * 4) * (.3 + r() * .5)}" height="${p * .45}" rx="${p * .2}" fill="${c}" opacity=".8"/>` : ''}<rect x="${cx - w * .12}" y="${y - h + p * .55}" width="${w * .24}" height="${p * .5}" rx="${p * .25}" fill="${C.deep}"/>${cap(x + rx * .3, y - h, w - rx * .6, w * .12)}`, w]; },
-  tarot(x, y, h, r, i) { const c = C.town[i % C.town.length], st = (cx, cy, s, f) => `<path d="M${cx} ${cy - s} Q${cx} ${cy} ${cx + s} ${cy} Q${cx} ${cy} ${cx} ${cy + s} Q${cx} ${cy} ${cx - s} ${cy} Q${cx} ${cy} ${cx} ${cy - s}Z" fill="${f}"/>`; /* Purple Ocean: tarot-card towers and a domed reading room with a glowing crystal ball */
-    if (i % 3 === 1) { const w = h * .95, b = h * .5, m = x + w / 2, R = w * .15;
-      return [`<path d="M${x} ${y} V${y - b} A${w / 2} ${h - b} 0 0 1 ${x + w} ${y - b} V${y}Z" fill="${c}"/><path d="M${x - 3} ${y - b + 2} A${w / 2 + 3} ${h - b + 3} 0 0 1 ${x + w + 3} ${y - b + 2} Q${m + w * .3} ${y - b - (h - b) * .55} ${m} ${y - b - (h - b) * .72} Q${m - w * .3} ${y - b - (h - b) * .55} ${x - 3} ${y - b + 2}Z" fill="${SN}"/>${st(m, y - h - h * .1, h * .09, C.acc)}<path d="M${m - w * .22} ${y} V${y - b * .62} A${w * .22} ${w * .22} 0 0 1 ${m + w * .22} ${y - b * .62} V${y}Z" fill="rgba(10,14,40,.45)"/><circle cx="${m}" cy="${y - b * .42}" r="${R * 1.9}" fill="${W1}" opacity=".18"/><circle cx="${m}" cy="${y - b * .42}" r="${R}" fill="${W1}"/><path d="M${m - R * .9} ${y - b * .42 + R * .9} h${R * 1.8} l${-R * .3} ${R * .6} h${-R * 1.2}Z" fill="${C.deep}"/>`, w]; }
-    const w = h * (.5 + r() * .08), b = h * (.86 + r() * .12), m = x + w / 2, p = w * .1, moon = i % 2;
-    let s = `<rect x="${x}" y="${y - b}" width="${w}" height="${b}" rx="${w * .1}" fill="${c}"/><rect x="${x + p}" y="${y - b + p}" width="${w - p * 2}" height="${b - p * 2}" rx="${w * .06}" fill="none" stroke="${SN}" stroke-width="${w * .035}" opacity=".85"/>`;
-    s += moon ? `<circle cx="${m}" cy="${y - b * .74}" r="${w * .17}" fill="${W1}"/><circle cx="${m + w * .08}" cy="${y - b * .77}" r="${w * .15}" fill="${c}"/>` : `<circle cx="${m}" cy="${y - b * .74}" r="${w * .12}" fill="${W1}"/>${st(m, y - b * .74, w * .28, W1).replace('fill=', 'opacity=".55" fill=')}`;
-    s += win(x + w * .26, y - b * .5, w * .48, w * .3, r() > .3) + win(x + w * .26, y - b * .3, w * .48, w * .3, r() > .45);
-    return [s + cap(x, y - b, w, w * .13), w]; },
-  chalk(x, y, h, r, i) { const c = C.town[i % C.town.length], k = h * .022, j = () => (r() - .5) * h * .035; if (i % 3 === 2) { const w = h * 1.05, b = h * .66; /* a whiteboard on an easel */
-      return [`<path d="M${x + w * .2} ${y - b} L${x + w * .1} ${y} M${x + w * .8} ${y - b} L${x + w * .9} ${y}" stroke="${SN}" stroke-width="${k * 1.4}" stroke-linecap="round"/><rect x="${x}" y="${y - h}" width="${w}" height="${h * .72}" rx="${h * .05}" fill="${C.board}" stroke="${SN}" stroke-width="${k * 1.6}"/><path d="M${x + w * .14} ${y - h * .9} V${y - h * .4} H${x + w * .86} M${x + w * .16} ${y - h * .45} Q${x + w * .4} ${y - h * .46} ${x + w * .5} ${y - h * .66} T${x + w * .82} ${y - h * .86}" fill="none" stroke="${c}" stroke-width="${k * 1.7}" stroke-linecap="round"/>`, w]; }
-    const w = h * .8, b = h * .58, m = x + w / 2; const o = `M${x + j()} ${y} L${x + j()} ${y - b} L${m + j()} ${y - h} L${x + w + j()} ${y - b} L${x + w + j()} ${y}`;
-    return [`<path d="${o}Z" fill="${C.house}"/><path d="${o}" fill="none" stroke="${SN}" stroke-width="${k * 1.5}" stroke-linejoin="round" stroke-linecap="round"/><path d="M${x - 5} ${y - b + 6} L${m + 2} ${y - h - 3} L${x + w + 6} ${y - b + 5}" fill="none" stroke="${c}" stroke-width="${k * 2.4}" stroke-linecap="round" stroke-linejoin="round"/>${win(m - w * .3, y - b * .74, w * .22, w * .24, r() > .2)}${win(m + w * .08, y - b * .74, w * .22, w * .24, r() > .4)}<path d="M${m - w * .1} ${y} v${-b * .34} h${w * .2} V${y}" fill="${W1}"/>`, w]; }
-};
-const tree = (x, y, h, c) => { const w = h * .5; let s = `<rect x="${x - h * .03}" y="${y - h * .12}" width="${h * .06}" height="${h * .13}" fill="#4a3428"/>`;
-  [[.1, 1, .42], [.34, .76, .36], [.58, .52, .42]].forEach(([b, k, t]) => { const yb = y - h * b, hw = w * k / 2; s += `<path d="M${x - hw} ${yb} Q${x - hw * .3} ${yb - h * t * .5} ${x} ${yb - h * t} Q${x + hw * .3} ${yb - h * t * .5} ${x + hw} ${yb} Q${x} ${yb + h * .04} ${x - hw} ${yb}Z" fill="${c}"/><path d="M${x - hw * .46} ${yb - h * t * .5} Q${x - hw * .14} ${yb - h * t * .74} ${x} ${yb - h * t - 1} Q${x + hw * .14} ${yb - h * t * .74} ${x + hw * .46} ${yb - h * t * .5} Q${x + hw * .2} ${yb - h * t * .56} ${x} ${yb - h * t * .42} Q${x - hw * .2} ${yb - h * t * .58} ${x - hw * .46} ${yb - h * t * .5}Z" fill="${SN}"/>`; }); return s; };
-const lamp = (x, y, h) => `${[.36, .27, .18, .1].map(k => `<circle cx="${x}" cy="${y - h}" r="${h * k}" fill="${W1}" opacity=".075"/>`).join('')}<path d="M${x} ${y} V${y - h * .9}" stroke="${C.deep}" stroke-width="${h * .045}" stroke-linecap="round"/><path d="M${x - h * .075} ${y - h * .9} h${h * .15} l${h * .025} ${-h * .16} h${-h * .2}Z" fill="${W1}"/><path d="M${x - h * .12} ${y - h * 1.05} Q${x} ${y - h * 1.2} ${x + h * .12} ${y - h * 1.05}Z" fill="${SN}"/>`;
-const prints = (x, y, s) => D.town === 'kennels' ? `<g transform="translate(${x} ${y}) scale(${s})" fill="${C.snow2}"><ellipse rx="7" ry="5.4"/><circle cx="-8" cy="-7" r="2.7"/><circle cx="-2.7" cy="-10" r="2.7"/><circle cx="3" cy="-10" r="2.7"/><circle cx="8.3" cy="-7" r="2.7"/></g>` : `<ellipse cx="${x}" cy="${y}" rx="${4.4 * s}" ry="${2.2 * s}" fill="${C.snow2}"/>`;
-const hills = (w, h, base, amp, step, r) => { let d = `M-40 ${h} V${base}`, px = -40, py = base; for (let x = -40; x < w + step; x += step) { const y = base - amp * r(); d += ` Q${px + step * .5} ${py} ${(px + x + step) / 2} ${(py + y) / 2}`; px = x + step; py = y; d += ` T${px} ${py}`; } return d + ` V${h}Z`; };
-
-let stepX = 0, H = 0, W = 0, G = 0, U = 1, midTop = 0;
-const DEP = {far:.1, mid:.42, near:.7, front:1};
-function buildWorld() {
-  W = root.clientWidth; H = root.clientHeight; U = wide() ? Math.min(W / 1180, H / 740) : Math.min(W / 390, H / 760); G = H * (wide() ? .215 : .2); stepX = wide() ? W * .5 : W * .9;
-  const gy = H - G, bh = wide() ? H * .21 : H * .215, r = rng(D.seed || 77); midTop = gy - bh * 1.2;
-  const svg = (w, inner) => `<svg width="${w}" height="${H}" viewBox="0 0 ${w} ${H}">${inner}</svg>`, wOf = k => Math.ceil(W + stepX * DEP[k] * (N - 1) + 40);
-  $('#far').innerHTML = svg(wOf('far'), `<path d="${hills(wOf('far'), H, gy - H * .07, H * .11, W * (wide() ? .24 : .5), r)}" fill="${C.far}" opacity=".72"/><path d="${hills(wOf('far'), H, gy - H * .02, H * .075, W * (wide() ? .16 : .34), r)}" fill="${C.far}"/>`);
-  let s = '', x = bh * .1, i = 0; const w = wOf('mid'); s += `<path d="${hills(w, H, gy + 4, bh * .1, W * .4, r)}" fill="${C.snow2}"/>`; let pts = [];
-  while (x < w) { const k = bh * (.56 + r() * .5), [g, bw] = TOWN[D.town](x, gy + 6, k, r, i++); s += g; pts.push([x + bw / 2, gy + 6 - k * .8]); x += bw + bh * (.1 + r() * .2); if (r() > .42) { const th = bh * (.42 + r() * .36); s += tree(x + th * .22, gy + 8, th, C.tree); x += th * .5; } }
-  /* light strings from roof to roof */
-  for (let a = 0; a + 1 < pts.length; a += 1) { if (a % 3 === 2) continue; const [p, q] = [pts[a], pts[a + 1]], sag = Math.abs(q[0] - p[0]) * .22, m = [(p[0] + q[0]) / 2, Math.max(p[1], q[1]) + sag]; s += `<path d="M${p} Q${m} ${q}" fill="none" stroke="${C.deep}" stroke-width="1.6" opacity=".7"/>`;
-    for (let t = .12; t < .95; t += .19) { const bx = (1 - t) ** 2 * p[0] + 2 * t * (1 - t) * m[0] + t * t * q[0], by = (1 - t) ** 2 * p[1] + 2 * t * (1 - t) * m[1] + t * t * q[1], c = C.bulbs[Math.round(t * 5 + a) % C.bulbs.length]; s += `<circle cx="${bx}" cy="${by + 3}" r="${bh * .042}" fill="${c}" opacity=".28"/><circle cx="${bx}" cy="${by + 3}" r="${bh * .019}" fill="${c}"/>`; } }
-  $('#mid').innerHTML = svg(w, s);
-  s = ''; const wn = wOf('near'); s += `<path d="${hills(wn, H, gy + G * .2, G * .16, W * .36, r)}" fill="${C.snow}"/>`; for (let a = W * .06; a < wn; a += W * (wide() ? .2 : .52) * (.8 + r() * .5)) s += r() > .4 ? lamp(a, gy + G * .24, bh * .62) : tree(a, gy + G * .26, bh * (.44 + r() * .3), C.tree2);
-  $('#near').innerHTML = svg(wn, s);
-  const wf = wOf('front'); s = `<path d="${hills(wf, H, gy + G * .36, G * .16, W * .5, r)}" fill="#fff"/><path d="${hills(wf, H, gy + G * .52, G * .08, W * .4, r)}" fill="${C.snow}"/>`; for (let a = 20, k = 0; a < wf; a += 26 * U, k++) if (Math.floor(k / 14) % 2 === 0) s += prints(a, gy + G * .47 + (k % 2 ? 7 : -3) * U + Math.sin(k * .3) * 5, U * .9);
-  $('#front').innerHTML = svg(wf, s);
+/* ── fireworks + champagne, both pure functions of time (so the GIF is deterministic) ── */
+const rnd = s => { let x = Math.sin(s * 9301 + 49297) * 233280; return x - Math.floor(x); };
+const COLS = [D.c.gold, '#ffffff', D.c.warm, D.c.gold];
+function bubbles(ctx, W, H, t, n) {
+  for (let i = 0; i < n; i++) {
+    const sp = 14 + rnd(i * 3.1) * 26, y0 = rnd(i * 7.7) * (H + 40);
+    const y = ((y0 - t * sp) % (H + 40) + H + 40) % (H + 40) - 20;
+    const x = rnd(i * 1.3) * W + Math.sin(t * (0.4 + rnd(i) * 0.6) + i) * 8;
+    const r = 0.6 + rnd(i * 5.5) * 1.5, a = (0.25 + 0.5 * Math.abs(Math.sin(t * 1.3 + i))) * (0.35 + rnd(i * 2.2) * 0.65);
+    ctx.globalAlpha = a; ctx.fillStyle = i % 4 ? D.c.gold : '#fff';
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
 }
-/* the same town, small, under the glass */
-function buildTown() { const r = rng((D.seed || 77) + 5); let s = `<circle cx="300" cy="92" r="26" fill="#fff3cf"/><circle cx="300" cy="92" r="36" fill="#fff3cf" opacity=".1"/><circle cx="300" cy="92" r="46" fill="#fff3cf" opacity=".07"/><circle cx="300" cy="92" r="60" fill="#fff3cf" opacity=".05"/><path d="M0 330 Q90 226 190 290 T400 262 V400 H0Z" fill="${C.far}" opacity=".6"/>`, x = 18, i = 0;
-  for (const h of [92, 116, 0, 104, 84]) { if (!h) { x = 262; continue; } const [g, w] = TOWN[D.town](x, 330, D.town === 'tents' ? h * .72 : h, r, i++); s += g; x += w + 8; }
-  $('#town').innerHTML = s + tree(118, 336, 78, C.tree) + tree(276, 338, 70, C.tree); }
+function burst(ctx, x, y, age, seed, R) {          /* age in s, R = radius px */
+  if (age < 0 || age > 2.6) return;
+  const n = 46, life = 2.6, g = R * 0.32;
+  for (let i = 0; i < n; i++) {
+    const an = (i / n) * Math.PI * 2 + rnd(seed + i) * 0.12, v = R * (0.72 + rnd(seed * 3 + i) * 0.34);
+    const pos = a => { const k = 1 - Math.exp(-a * 2.4); return [x + Math.cos(an) * v * k, y + Math.sin(an) * v * k + g * a * a]; };
+    const a1 = age, a0 = Math.max(0, age - 0.18), [x1, y1] = pos(a1), [x0, y0] = pos(a0);
+    const fade = Math.max(0, 1 - age / life);
+    ctx.globalAlpha = fade * (age > 1.4 ? 0.6 + 0.4 * Math.sin(age * 30 + i) : 1);
+    ctx.strokeStyle = COLS[(i + seed) % COLS.length]; ctx.lineWidth = Math.max(1, R / 110);
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+  }
+  if (age < 0.25) { ctx.globalAlpha = 1 - age / 0.25; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x, y, R * 0.05, 0, 7); ctx.fill(); }
+  ctx.globalAlpha = 1;
+}
+function trail(ctx, x, y, age, H) {               /* the rising shell before a burst; age<0 */
+  if (age >= 0 || age < -0.7) return;
+  const k = 1 + age / 0.7, yy = H + 10 - (H + 10 - y) * (1 - (1 - k) * (1 - k));
+  ctx.globalAlpha = 0.8; ctx.strokeStyle = D.c.gold; ctx.lineWidth = 1.2;
+  ctx.beginPath(); ctx.moveTo(x, yy); ctx.lineTo(x, yy + 22); ctx.stroke(); ctx.globalAlpha = 1;
+}
+function fitCanvas(cv, W, H) { const r = Math.min(2, devicePixelRatio || 1); cv.width = W * r; cv.height = H * r; const c = cv.getContext('2d'); c.setTransform(r, 0, 0, r, 0, 0); return c; }
 
-/* ── snow inside the glass. calm → lifted and whirled → settled, as one closed loop, so the GIF is seamless ── */
-const FL = (() => { const r = rng(9); return Array.from({length: 190}, (_, i) => ({a: r() * TAU, d: Math.sqrt(r()) * .93, n: 1 + Math.floor(r() * 3), rx: (r() * 2 - 1) * .82, ry: .66 + r() * .16, z: .5 + r() * 1.1, f: i % 4 === 0, y0: r() * 2, k: 1 + Math.floor(r() * 2), w: r() * TAU, dl: r() * .16})); })();
-const flk = $('#flakes'), fx = flk.getContext('2d');
-function sizeFlakes() { const d = $('.ball').clientWidth, p = Math.min(2, devicePixelRatio || 1); flk.width = flk.height = d * p; }
-function flakes(q, t) { /* q: 0…1 through a shake, t: 0…1 through the slow fall */
-  const S = flk.width, R = S / 2; fx.clearRect(0, 0, S, S); fx.fillStyle = '#fff';
-  for (const p of FL) { let x, y;
-    if (p.f) { y = ((p.y0 + t * 2 * p.k) % 2) - 1; x = p.rx + Math.sin(t * TAU * p.k + p.w) * .05; } else { x = p.rx; y = p.ry; }
-    const u = clamp((q - p.dl * .5) / (1 - p.dl), 0, 1), up = u < .16 ? ease(u / .16) : u > .58 ? 1 - ease((u - .58) / .42) : 1, ang = p.a + TAU * p.n * ease(u), sx = Math.cos(ang) * p.d, sy = Math.sin(ang) * p.d * .92 - .04;
-    x += (sx - x) * up; y += (sy - y) * up; const m = Math.hypot(x, y); if (m > .965) { x *= .965 / m; y *= .965 / m; }
-    fx.globalAlpha = p.f ? .9 : .25 + .72 * up; fx.beginPath(); fx.arc(R + x * R, R + y * R, p.z * S / 175, 0, TAU); fx.fill(); } }
-const wob = q => q <= 0 || q >= .3 ? 0 : Math.sin(q / .3 * Math.PI * 7) * (1 - q / .3) * 9;
+/* ── countdown ── */
+const TARGET = new Date(2027, 0, 1, 0, 0, 0).getTime();
+const clockHTML = (ms, withDays) => {
+  const s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+  const cells = withDays ? [[d, U.d], [pad(h), U.h], [pad(m), U.m], [pad(x), U.s]] : [[pad(h), U.h], [pad(m), U.m], [pad(x), U.s]];
+  return cells.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('');
+};
 
-/* ── words ── */
-const set = (s, h) => { $(s).innerHTML = h; };
-set('#gk', T.gift.k); set('#gh', T.gift.h); set('#gp', GIF ? T.gift.gifp || T.gift.p : T.gift.p); set('#open', GIF ? T.gift.gifb || T.gift.b : T.gift.b); set('#os', T.gift.s); set('#p1', T.gift.to); if ((T.gift.to || '').length > 15) { const p1 = $('#p1'); p1.style.fontSize = 'calc(var(--D)*' + Math.max(.03, .056 * 15 / T.gift.to.length).toFixed(4) + ')'; p1.style.whiteSpace = 'nowrap'; } set('#p2', T.gift.from); set('#skip', T.gift.skip); $('#skip').href = link('');
-$('#globe').setAttribute('aria-label', T.gift.b); $('#gart').src = D.globeArt; $('#barLogo').src = D.icon; set('#barT', T.bar);
-if (langs.length > 1) $('#lang').innerHTML = langs.map(l => `<a class="${l === L ? 'on' : ''}" href="${location.pathname.split('/').pop() || 'wrapped.html'}?lang=${l}">${D.names[l]}</a>`).join('');
-const bow = '<svg viewBox="0 0 40 40"><path d="M20 21C11 7 3 9 4 17s10 7 16 4c6 3 15 4 16-4s-7-10-16 4Z" fill="#fff"/><path d="M19 22l-7 13M21 22l7 13" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.6" fill="' + C.warm + '"/></svg>';
-const rv = i => `class="rv" style="--i:${i}"`, rvc = (c, i, st = '') => `class="${c} rv" style="--i:${i};${st}"`;
-T.cards.forEach((c, n) => { let i = 0, h = c.k ? `<div class="k">${c.k}</div>` : '';
-  if (c.big && c.bigFirst) h += `<div ${rvc('big' + (c.big.length > 5 ? ' r' : ''), i++)}>${c.big}${c.star ? '<i>★</i>' : ''}</div>` + (c.lab ? `<div ${rvc('lab', i++)}>${c.lab}</div>` : '');
-  if (c.h) h += `<h2 ${rv(i++)}>${c.h}</h2>`;
-  if (c.big && !c.bigFirst) h += `<div ${rvc('big' + (c.big.length > 5 ? ' r' : ''), i++)}>${c.big}${c.star ? '<i>★</i>' : ''}</div>` + (c.lab ? `<div ${rvc('lab', i++)}>${c.lab}</div>` : '');
-  if (c.p) h += `<p ${rvc('p', i++)}>${c.p}</p>`;
-  if (c.nums) h += `<div class="nums">${c.nums.map(x => `<div ${rv(i++)}><div class="big r">${x.n}</div><div class="lab">${x.t}</div></div>`).join('')}</div>`;
-  if (c.quotes) h += `<div class="qs">${c.quotes.map(x => `<div ${rvc('q', i++)}>${x.q}<small>${x.by}</small></div>`).join('')}</div>`;
-  if (c.rows) h += `<div class="rows">${c.rows.map(x => `<div ${rvc('row', i++)}><b>${x.n}</b><span>${x.t}</span></div>`).join('')}</div>`;
-  if (c.ideas) h += `<div class="ideas">${c.ideas.map((x, k) => `<div ${rvc('idea', i++, '--c:' + C.wraps[k % C.wraps.length])}><span class="bow">${bow}</span><div>${x.t}<small>${x.r}</small></div></div>`).join('')}</div>`;
-  if (c.note) h += `<div ${rvc('note', i++)}>${c.note}</div>`;
-  if (c.chip) h += `<div ${rv(i++)}><span class="chip">${c.chip}</span></div>`;
-  if (c.end) h += `<div ${rvc('btns', i++)}><a href="${link('view=proto')}">${T.b1}<span>→</span></a><a href="${link('')}">${T.b2}<span>→</span></a><a href="${D.demo}">${T.b3}<span>↗</span></a></div><button ${rvc('replay', i++)} data-replay>${T.replay}</button>`;
-  const e = document.createElement('section'); e.className = 'txt'; e.innerHTML = h; $('#texts').appendChild(e);
-  const s = document.createElement('div'); s.className = 'src'; s.innerHTML = c.src || ''; $('#texts').appendChild(s);
-  let p = null; if (c.pic) { p = document.createElement('div'); p.className = 'pic' + (c.shot ? ' shot' : ''); p.innerHTML = `<img src="${c.pic}" alt="${c.alt || ''}">`; }
-  if (c.hang) { p = document.createElement('div'); p.className = 'hang'; p.innerHTML = c.hang.map((x, k) => `<figure style="--dl:${-k * 1.7}s"><img src="${x}" alt=""></figure>`).join(''); }
-  if (p) $('#pics').appendChild(p); c._ = {e, s, p}; });
-
-/* ── place the pictures under the words: a phone always starts below its text and stands in the snow ── */
-function layout() { const gy = H - G, picsB = gy + G * .5;
-  T.cards.forEach(c => { const {e, s, p} = c._; const bottom = e.offsetTop + e.offsetHeight; c._.b = bottom;
-    if (!p) return;
-    if (c.pic) { const top = wide() ? H * .15 : bottom + 20 * U, w = wide() ? Math.min(W * .25, H * .37) : Math.min(W * .56, 226 * U); const vis = picsB - top; p.style.cssText = `width:${w}px;top:${top}px;height:${Math.max(0, vis)}px;overflow:hidden;` + (wide() ? `left:${W * .62}px` : `left:${(W - w) / 2}px`); p.style.display = vis < 90 * U ? 'none' : ''; }
-    else { const f = [...p.children], n = f.length, top = wide() ? H * .2 : bottom + 34 * U, room = gy - G * .1 - top; p.style.top = top + 'px'; p.style.height = room + 'px';
-      f.forEach((g, k) => { const w = wide() ? Math.min(W * .125, room / 2.35) : Math.min(W * .27, room / 2.35); g.style.width = w + 'px'; g.style.left = (wide() ? W * .53 + k * w * 1.14 : (W - n * w - (n - 1) * 14 * U) / 2 + k * (w + 14 * U)) + 'px'; const d = [6, 34, 14, 40][k % 4] * U; g.style.top = d + 'px'; g.style.setProperty('--h', d + 8 * U + 'px'); }); } }); }
-
-/* ── progress: a string of bulbs, one lit per card ── */
-function bulbs() { const w = W, y0 = 8 * U, seg = w / N; let s = '', d = `M0 ${y0}`; for (let i = 0; i < N; i++) d += ` Q${seg * (i + .5)} ${y0 + 20 * U} ${seg * (i + 1)} ${y0}`; s = `<path d="${d}" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>`;
-  for (let i = 0; i < N; i++) { const c = C.bulbs[i % C.bulbs.length], x = seg * (i + .5), y = y0 + 10 * U; s += `<g class="bu" data-i="${i}"><circle cx="${x}" cy="${y + 9 * U}" r="${15 * U}" fill="${c}" opacity="0"/><rect x="${x - 2.6 * U}" y="${y - 2 * U}" width="${5.2 * U}" height="${5 * U}" rx="1" fill="#d9dcea"/><path d="M${x} ${y + 17 * U} C${x - 8 * U} ${y + 12 * U} ${x - 5 * U} ${y + 3 * U} ${x} ${y + 3 * U} C${x + 5 * U} ${y + 3 * U} ${x + 8 * U} ${y + 12 * U} ${x} ${y + 17 * U}Z" fill="${c}"/></g>`; }
-  $('#bulbs').innerHTML = `<svg viewBox="0 0 ${w} ${44 * U}" preserveAspectRatio="none">${s}</svg>`; litBulbs(); }
-function litBulbs() { document.querySelectorAll('.bu').forEach((g, i) => { const on = i < cur, now = i === cur; g.children[2].style.opacity = on || now ? 1 : .26; g.children[0].style.opacity = now ? .2 + .4 * prog : on ? .28 : 0; }); }
-
-/* ── sky, snow, fireworks ── */
-const sctx = $('#stars').getContext('2d'), nctx = $('#snow').getContext('2d'), wctx = $('#fw').getContext('2d'), PR = Math.min(2, devicePixelRatio || 1);
-function sizeCanvas() { for (const id of ['#stars', '#snow', '#fw']) { const c = $(id); c.width = W * PR; c.height = H * PR; c.getContext('2d').setTransform(PR, 0, 0, PR, 0, 0); } }
-const ST = (() => { const r = rng(31); return Array.from({length: 110}, () => [r(), r() * .6, .5 + r() * 1.1, r() * TAU]); })(), SF = (() => { const r = rng(55); return Array.from({length: 90}, () => [r(), r(), .8 + r() * 2.2, .4 + r() * .8, r() * TAU]); })();
-let starA = .7;
-function stars(t) { sctx.clearRect(0, 0, W, H); sctx.fillStyle = '#fff'; for (const [x, y, s, p] of ST) { sctx.globalAlpha = starA * (.35 + .5 * (.5 + .5 * Math.sin(t * TAU * 2 + p))); sctx.beginPath(); sctx.arc(x * W, y * H, s, 0, TAU); sctx.fill(); } }
-function snowfall(t) { nctx.clearRect(0, 0, W, H); nctx.fillStyle = '#fff'; for (const [x, y, s, v, p] of SF) { const yy = ((y + t * v * .055) % 1) * (H + 20) - 10, xx = ((x + Math.sin(t * .5 + p) * .015 + 1) % 1) * W; nctx.globalAlpha = .62; nctx.beginPath(); nctx.arc(xx, yy, s * (wide() ? 1.15 : 1), 0, TAU); nctx.fill(); } }
-const FW = (() => { const r = rng(12); return Array.from({length: 9}, (_, i) => ({t: i * .62, x: r(), y: r(), n: 34 + Math.floor(r() * 16), c: i, r: .6 + r() * .5, s: r()})); })();
-function fire(t) { wctx.clearRect(0, 0, W, H); if (t < 0) return; const LOOP = 5.6, [x0, x1, y0, y1] = wide() ? [.56, .95, .14, .5] : [.1, .9, .5, .68];
-  for (const f of FW) { const a = ((t - f.t) % LOOP + LOOP) % LOOP; if (t < f.t || a > 2.1) continue; const cx = (x0 + (x1 - x0) * f.x) * W, cy = (y0 + (y1 - y0) * f.y) * H;
-    if (a < .5) { const e = 1 - (1 - a / .5) ** 2, y = H - G + (cy - H + G) * e; wctx.globalAlpha = .9; wctx.strokeStyle = C.warm; wctx.lineWidth = 2; wctx.beginPath(); wctx.moveTo(cx, y + 26 * (1 - e)); wctx.lineTo(cx, y); wctx.stroke(); continue; }
-    const b = (a - .5) / 1.6, e = 1 - (1 - b) ** 3, R = Math.min(W, H) * (wide() ? .19 : .22) * f.r; for (let k = 0; k < f.n; k++) { const g = k / f.n * TAU + f.s, rr = R * e * (k % 2 ? 1 : .62), x = cx + Math.cos(g) * rr, y = cy + Math.sin(g) * rr + 26 * b * b; wctx.globalAlpha = (1 - b) ** 1.2; wctx.strokeStyle = C.bulbs[(f.c + (k % 2)) % C.bulbs.length]; wctx.lineWidth = 2.6; wctx.lineCap = 'round'; wctx.beginPath(); wctx.moveTo(cx + Math.cos(g) * rr * .84, cy + Math.sin(g) * rr * .84 + 22 * b * b); wctx.lineTo(x, y); wctx.stroke(); } } }
-
-/* ── going through the evening ── */
-const SKY = D.sky, mix = (a, b, t) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), [x, y] = [p(a), p(b)]; return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
-function sky(n) { let s; const last = N - 1, mid = N - 2; if (n < 0) s = SKY.gift || SKY.dusk; else if (n >= last) s = SKY.dawn; else if (n === mid) s = SKY.midnight; else { const t = clamp(n / 4, 0, 1); s = SKY.dusk.map((c, i) => mix(c, SKY.night[i], t)); }
-  s.forEach((c, i) => root.style.setProperty('--s' + (i + 1), c)); root.classList.toggle('dawn', n === last); starA = n < 0 ? .5 : n === last ? .1 : .35 + .5 * clamp(n / 4, 0, 1);
-  const m = $('#moon'); m.style.opacity = n < 0 || n === last ? 0 : 1; const k = clamp(n, 0, 10) / 10;
-  if (wide()) { if (n >= 0 && T.cards[n].pic) m.style.opacity = 0; m.style.left = '0'; m.style.top = '0'; m.style.transform = `translate(${W * (.89 - .3 * k)}px,${H * (.13 + (1 - Math.sin(k * Math.PI)) * .09)}px)`; }
-  else { /* phones: the moon only shows where there is open sky under the words */
-    const c = T.cards[Math.max(0, n)], b = c._ ? c._.b || 0 : 0, sink = Math.max(0, b - midTop + 6 * U), gap = midTop + sink - b, z = 74 * U; m.style.left = '0'; m.style.top = '0';
-    if (n < 0 || c.pic || c.hang || n >= mid || gap < z * 1.25) m.style.opacity = 0; m.style.transform = `translate(${W * (.74 - .3 * k)}px,${b + (gap - z) * .45}px)`; } }
-let cur = -1, prog = 0, paused = false, held = false, t0 = 0, shakeAt = -1, fwAt = 0; const MS = c => c.ms || 8500;
-function show(n) { n = clamp(n, 0, N - 1); cur = n; prog = 0; t0 = performance.now(); sky(n); fwAt = performance.now();
-  const {b} = T.cards[n]._, sink = Math.max(0, b - midTop + (wide() ? 14 : 6) * U);
-  for (const k in DEP) $('#' + k).style.transform = `translate(${-n * stepX * DEP[k]}px,${k === 'mid' ? sink : k === 'near' ? sink * .55 : 0}px)`;
-  T.cards.forEach((c, i) => { const {e, s, p} = c._; e.classList.toggle('on', i === n); s.classList.toggle('on', i === n); e.inert = i !== n; if (p) { p.classList.toggle('on', i === n); p.classList.toggle('gone', i < n); } }); litBulbs(); }
-function start(n) { $('#gift').style.opacity = 0; setTimeout(() => $('#gift').style.visibility = 'hidden', 700); $('#gift').inert = true; $('#story').classList.add('on'); show(n || 0); }
-function home() { cur = -1; $('#story').classList.remove('on'); const g = $('#gift'); g.style.visibility = ''; g.style.opacity = 1; g.inert = false; $('#globe').style.transform = ''; $('#flash').style.opacity = 0; opening = false; sky(-1); $('#globe').focus({preventScroll: true}); }
-let opening = false;
-function open() { if (opening) return; opening = true; if (RM) return start(0); shakeAt = performance.now(); const g = $('#globe');
-  setTimeout(() => { const o = $('.ball').getBoundingClientRect(), dx = innerWidth / 2 - (o.left + o.width / 2), dy = innerHeight / 2 - (o.top + o.height / 2); g.style.transformOrigin = '50% 40%';
-    g.animate([{transform: 'none'}, {transform: `translate(${dx}px,${dy}px) scale(5.5)`}], {duration: 1000, easing: 'cubic-bezier(.6,0,.6,1)', fill: 'forwards'}).id = 'zoom';
-    $('#flash').animate([{opacity: 0}, {opacity: 0, offset: .55}, {opacity: 1}], {duration: 950, fill: 'forwards'}); }, 1500);
-  setTimeout(() => { start(0); g.getAnimations().forEach(a => a.cancel()); g.style.transformOrigin = ''; $('#flash').getAnimations().forEach(a => a.cancel()); $('#flash').animate([{opacity: 1}, {opacity: 0}], {duration: 900}); }, 2480); }
-
-const born = performance.now();
-function frame(now) { const t = (now - born) / 1000;
-  if (cur < 0) { const q = shakeAt < 0 ? 0 : (now - shakeAt) / 5200; if (q >= 1) shakeAt = -1; flakes(clamp(q, 0, 1), (t / 9) % 1); if (!drag && $('#globe').getAnimations().length === 0) $('#globe').style.transform = q > 0 && q < .3 ? `rotate(${wob(q)}deg)` : ''; }
-  else { snowfall(t); if (cur === N - 2) fire((now - fwAt) / 1000 - .5); else wctx.clearRect(0, 0, W, H);
-    if (!paused && !held && !document.hidden && cur < N - 1) { prog = (now - t0) / MS(T.cards[cur]); if (prog >= 1) show(cur + 1); } else t0 = now - prog * MS(T.cards[cur]); litBulbs(); }
-  stars(t / 6.4 % 1); requestAnimationFrame(frame); }
-function size() { buildWorld(); sizeCanvas(); sizeFlakes(); layout(); bulbs(); }
-
-/* ── hands: shake it by dragging, tapping or pressing Enter ── */
-let drag = null, moved = 0; const gl = $('#globe');
-gl.addEventListener('pointerdown', e => { if (GIF) return; drag = {x: e.clientX, l: e.clientX, d: 0, turns: 0}; moved = 0; gl.setPointerCapture(e.pointerId); });
-gl.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, v = e.clientX - drag.l; if (Math.sign(v) && Math.sign(v) !== drag.d) { drag.turns++; drag.d = Math.sign(v); } drag.l = e.clientX; moved = Math.max(moved, Math.abs(dx)); gl.style.transform = `rotate(${clamp(dx / 9, -14, 14)}deg)`; if (Math.abs(dx) > 14 && shakeAt < 0) shakeAt = performance.now(); if (drag.turns > 4) { drag = null; open(); } });
-const up = () => { if (!drag) return; drag = null; open(); }; gl.addEventListener('pointerup', up); gl.addEventListener('pointercancel', () => { drag = null; });
-gl.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } }); $('#open').onclick = open;
-let hold = 0; const tap = $('#tap');
-tap.addEventListener('pointerdown', () => { hold = performance.now(); held = true; }); tap.addEventListener('pointerup', e => { held = false; if (performance.now() - hold > 450) return; show(cur + (e.clientX < innerWidth * .3 ? -1 : 1)); }); tap.addEventListener('pointercancel', () => held = false);
-$('#texts').addEventListener('click', e => { if (e.target.closest('[data-replay]')) show(0); else if (!e.target.closest('a,button')) show(cur + (e.clientX < innerWidth * .3 ? -1 : 1)); });
-$('#prev').onclick = () => show(cur - 1); $('#next').onclick = () => show(cur + 1); $('#close').onclick = home;
-$('#pause').onclick = () => { paused = !paused; $('#pause').setAttribute('aria-label', paused ? 'Play' : 'Pause'); $('#pause path').setAttribute('d', paused ? 'M7 4l9 6-9 6z' : 'M7 4v12M13 4v12'); };
-addEventListener('keydown', e => { if (cur < 0) return; if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'Escape') home(); });
-let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { size(); if (cur >= 0) show(cur); else sky(-1); }, 150); });
-
-/* ── soft lights behind the globe ── */
-{ const r = rng(D.seed || 21); let s = ''; const n = GIF ? 9 : 17; for (let i = 0; i < n; i++) { const z = (GIF ? 30 : 34) + r() * (GIF ? 44 : 78); s += `<i style="--x:${(r() * 104 - 4).toFixed(1)}%;--y:${(r() * 62).toFixed(1)}%;--s:${z.toFixed(0)}px;--c:${C.bulbs[i % C.bulbs.length]};--dl:${(-r() * 3.2).toFixed(2)}s"></i>`; } $('#bokeh').innerHTML = s; }
-if (GIF) { root.classList.add('gif'); if (SQ) root.classList.add('sq'); }
-buildTown(); sky(-1); size();
-if (GIF) {
-  const m = T.gift.minis, pos = SQ ? [[26, 250], [432, 214], [40, 398]] : [[312, 16], [484, 26], [432, 244]]; $('#minis').innerHTML = m.map((x, i) => `<div class="mini" style="left:${pos[i][0]}px;top:${pos[i][1]}px"><b>${x.n}</b>${x.t}</div>`).join('');
-  window.GIF_MS = 6400; const CSSA = () => document.getAnimations();
-  window.gifAt = ms => { const q = clamp((ms - 700) / 5400, 0, 1), t = ms / 6400; CSSA().forEach(a => { a.pause(); a.currentTime = 3200; }); flakes(q, t); stars(0); gl.style.transform = `rotate(${wob(q)}deg)`;
-    document.querySelectorAll('.mini').forEach((e, i) => { const a = 1900 + i * 230, z = 5250 + i * 110, k = ms < a ? 0 : ms < a + 380 ? (ms - a) / 380 : ms < z ? 1 : ms < z + 260 ? 1 - (ms - z) / 260 : 0, b = k < 1 && ms < a + 380 ? 1 + 1.9 * (k - 1) ** 3 + .9 * (k - 1) ** 2 : k; e.style.opacity = clamp(k * 1.6, 0, 1); e.style.transform = `translateY(${(1 - b) * 26}px) scale(${.7 + .3 * b}) rotate(${[-3, 2.5, -2][i]}deg)`; }); };
+/* ── GIF / og mode ── */
+if (Q.has('gif')) {
+  document.body.classList.add('gif'); if (Q.has('sq')) document.body.classList.add('sq');
+  const GH = Q.has('sq') ? 600 : 400; document.body.style.setProperty('--gh', GH + 'px');
+  $('#gname').textContent = D.app; $('#gtag').textContent = U.tag;
+  $('#gkick').textContent = G.gifk || ('To ' + D.app + ' · from Adapty');
+  $('#gh').innerHTML = G.gifh || G.h; $('#gp').textContent = G.gifp || G.p; $('#gb').textContent = G.gifb || (U.start + ' →');
+  const cv = $('#gfx'), ctx = fitCanvas(cv, 600, GH);
+  const sq = Q.has('sq'), cx = sq ? 300 : 485, cy = sq ? 150 : 150;
+  const shots = [[3.0, cx, cy - 20, 3, sq ? 120 : 92], [3.55, cx - (sq ? 170 : 110), cy + 30, 11, sq ? 90 : 70], [3.9, cx + (sq ? 170 : 90), cy + 50, 17, sq ? 84 : 62], [4.6, cx - 40, cy - 40, 23, sq ? 100 : 76]];
+  window.GIF_MS = 6400;
+  window.gifAt = ms => {
+    const t = ms / 1000; ctx.clearRect(0, 0, 600, GH);
+    bubbles(ctx, 600, GH, t + 4, 46);
+    shots.forEach(([t0, x, y, sd, R]) => { trail(ctx, x, y, t - t0, GH); burst(ctx, x, y, t - t0, sd, R); });
+    const left = Math.max(0, 3000 - ms);
+    $('#gclock').innerHTML = clockHTML(Math.ceil(left / 1000) * 1000, false);
+  };
   gifAt(+(Q.get('t') || 0));
-} else { requestAnimationFrame(frame); if (Q.has('card')) start(+Q.get('card') - 1); else if (Q.has('open')) open(); if (Q.has('still')) paused = true; }
-document.fonts.ready.then(() => { layout(); bulbs(); if (cur >= 0) show(cur); });
-addEventListener('load', () => { layout(); if (cur >= 0) show(cur); });
-window.__globe = {show, home, open, get cur() { return cur; }, N, box: () => T.cards.map(c => c._)};
+  return;
+}
+
+/* ── page ── */
+$('#appname').textContent = D.app; $('#tag').textContent = U.tag;
+$('#skip').textContent = G.skip || U.skip; $('#skip').href = link('');
+if (langs.length > 1) $('#lang').innerHTML = langs.map(l => `<a class="${l === L ? 'on' : ''}" href="wrapped.html?lang=${l}">${D.names[l]}</a>`).join('');
+const cards = T.cards, N = cards.length;
+const stage = $('#stage');
+const mini = (G.minis || []).map(m => `<div><b>${m.n}</b><span>${m.t}</span></div>`).join('');
+const heroDigits = `<div class="yr" id="yr" role="img" aria-label="2027"><span class="g">202</span><span class="dg"><i>6<br>7</i></span></div>`;
+let html = `<section class="view" data-i="0"><div class="wrap"><div class="hero">
+  <div><div class="kick rv">${esc(G.k)}</div><h1 class="rv" style="--d:80">${G.h}</h1><p class="lead rv" style="--d:160">${esc(G.p)}</p>
+  <div class="minis rv" style="--d:240">${mini}</div>
+  <div class="ctas rv" style="--d:320"><button class="btn" id="go">${esc(G.b || U.start)} <span>→</span></button><a class="btn ghost" href="${link('')}">${esc(G.skip || U.skip)}</a></div></div>
+  <div class="year rv" style="--d:120">${heroDigits}<div class="clock" id="clock"></div><div class="clockcap" id="clockcap"></div></div>
+</div></div></section>`;
+const vis = c => c.mid ? `<div class="vis yrvis rv" style="--d:200"><div class="yr roll" role="img" aria-label="2027"><span class="g">202</span><span class="dg"><i>6<br>7</i></span></div><div class="clock" data-mid></div></div>` : c.hang ? `<div class="vis rv" style="--d:200"><div class="hang">${c.hang.map(s => `<img src="${s}" alt="">`).join('')}</div></div>`
+  : c.pic ? `<div class="vis rv" style="--d:200"><img class="ph" src="${c.pic}" alt=""></div>` : '';
+cards.forEach((c, i) => {
+  const v = vis(c), mid = c.mid, end = c.end;
+  let b = `<div class="no rv">${pad(i + 1)} / ${pad(N)}</div>`;
+  if (c.k) b += `<div class="kick rv" style="--d:40">${esc(c.k)}</div>`;
+  if (c.big && c.bigFirst) b += `<div class="big rv" style="--d:80"><b>${c.big}${c.star ? '<span class="st">★</span>' : ''}</b><span>${esc(c.lab)}</span></div>`;
+  if (c.h) b += `<h2 class="rv" style="--d:80">${c.h}</h2>`;
+  if (c.big && !c.bigFirst) b += `<div class="big rv" style="--d:140"><b>${c.big}${c.star ? '<span class="st">★</span>' : ''}</b><span>${esc(c.lab)}</span></div>`;
+  if (c.p) b += `<p class="p rv" style="--d:160">${c.p}</p>`;
+  if (c.quotes) b += `<div class="quotes rv" style="--d:220">${c.quotes.map(q => `<figure><blockquote>${q.q}</blockquote><figcaption>${q.by}</figcaption></figure>`).join('')}</div>`;
+  if (c.rows) b += `<ol class="rows rv" style="--d:220">${c.rows.map(r => `<li><b>${r.n}</b><span>${r.t}</span></li>`).join('')}</ol>`;
+  if (c.note) b += `<p class="note rv" style="--d:300">${c.note}</p>`;
+  if (c.ideas) b += `<ol class="ideas rv" style="--d:200">${c.ideas.map((x, j) => `<li><span class="n">${pad(j + 1)}</span><span class="t">${x.t}</span><span class="r">${x.r}</span></li>`).join('')}</ol>`;
+  if (c.nums) b += `<div class="nums rv" style="--d:200">${c.nums.map(x => `<div><b>${x.n}</b><span>${x.t}</span></div>`).join('')}</div>`;
+  if (c.chip) b += `<div><span class="chip rv" style="--d:260">${esc(c.chip)}</span></div>`;
+  if (end) b += `<div class="endbtns rv" style="--d:240"><a class="btn" href="${link('view=proto')}">${U.b1} <span>→</span></a><a class="btn ghost" href="${link('')}">${U.b2} <span>→</span></a><a class="btn ghost" href="${D.demo}" target="_blank" rel="noopener">${U.b3} <span>↗</span></a></div>`;
+  if (c.src) b += `<p class="src rv" style="--d:340">${c.src}</p>`;
+  if (end) b += `<p style="margin-top:22px"><button class="skip rv" style="--d:380" id="again">↺ ${U.again}</button></p>`;
+  html += `<section class="view" data-i="${i + 1}" ${mid ? 'data-midnight' : ''}${end ? ' data-end' : ''}><div class="wrap"><div class="slide ${v ? '' : 'solo'}"><div>${b}</div>${v}</div></div></section>`;
+});
+stage.innerHTML = html;
+$('#prog').innerHTML = cards.map((_, i) => `<i data-j="${i + 1}"></i>`).join('');
+const views = [...stage.children];
+let cur = -1;
+const fx = $('#fx'); let fctx, FW = 0, FH = 0;
+const size = () => { FW = innerWidth; FH = innerHeight; fctx = fitCanvas(fx, FW, FH); };
+size(); addEventListener('resize', size);
+let shows = [];                                   /* fireworks scheduled in page time */
+const fire = (k = 3) => { const t = performance.now() / 1000, big = Math.min(FW, 1200);
+  for (let j = 0; j < k; j++) shows.push([t + 0.7 + j * 0.55, FW * (0.55 + rnd(t + j) * 0.38), FH * (0.18 + rnd(t * 2 + j) * 0.3), Math.floor(rnd(t + j * 9) * 40), big * (0.09 + rnd(j + t) * 0.05)]); };
+function show(i) {
+  i = Math.max(0, Math.min(N, i)); if (i === cur) return; cur = i;
+  views.forEach((v, j) => v.classList.toggle('on', j === i));
+  views[i].scrollTop = 0;
+  $('#app').classList.toggle('reading', i > 0);
+  $('#count').textContent = i ? pad(i) + ' / ' + pad(N) : '';
+  [...$('#prog').children].forEach((p, j) => { p.classList.toggle('done', j + 1 < i); p.classList.toggle('on', j + 1 === i); });
+  $('#prev').disabled = i === 0; $('#next').disabled = i === N;
+  if (!RM && (views[i].hasAttribute('data-midnight') || views[i].hasAttribute('data-end'))) fire(views[i].hasAttribute('data-end') ? 2 : 4);
+  const u = new URL(location); i ? u.searchParams.set('card', i) : u.searchParams.delete('card'); history.replaceState(null, '', u);
+}
+$('#go').onclick = () => show(1);
+$('#prev').onclick = () => show(cur - 1);
+$('#next').onclick = () => show(cur + 1);
+$('#prog').onclick = e => { const j = e.target.dataset.j; if (j) show(+j); };
+$('#again').onclick = () => show(0);
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'Escape') show(0); });
+let tx = null; stage.addEventListener('touchstart', e => tx = [e.touches[0].clientX, e.touches[0].clientY], {passive: true});
+stage.addEventListener('touchend', e => { if (!tx) return; const dx = e.changedTouches[0].clientX - tx[0], dy = e.changedTouches[0].clientY - tx[1]; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1)); tx = null; });
+
+/* countdown */
+const tick = () => {
+  const left = TARGET - Date.now();
+  if (left > 0) { $('#clock').innerHTML = clockHTML(left, true); $('#clockcap').textContent = U.until; }
+  else { $('#clock').innerHTML = ''; $('#clockcap').textContent = U.now; }
+  document.querySelectorAll('[data-mid]').forEach(el => el.innerHTML = clockHTML(0, false));
+};
+tick(); setInterval(tick, 1000);
+setTimeout(() => $('#yr').classList.add('roll'), RM ? 0 : 700);
+if (!RM) setTimeout(() => fire(3), 1500);
+
+/* animation loop */
+const t0 = performance.now() / 1000;
+const loop = () => {
+  const t = performance.now() / 1000; fctx.clearRect(0, 0, FW, FH);
+  bubbles(fctx, FW, FH, t - t0 + 3, Math.round(Math.min(90, FW / 16)));
+  shows = shows.filter(s => t - s[0] < 2.8);
+  shows.forEach(([ts, x, y, sd, R]) => { trail(fctx, x, y, t - ts, FH); burst(fctx, x, y, t - ts, sd, R); });
+  requestAnimationFrame(loop);
+};
+if (!RM) loop(); else bubbles(fctx, FW, FH, 3, 60);
+show(Math.max(0, Math.min(N, +(Q.get('card') || 0))));
+if (RM) { $('#yr').classList.add('roll'); }
 })();
 </script>
 </body>
