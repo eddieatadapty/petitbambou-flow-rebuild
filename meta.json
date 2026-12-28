@@ -1,0 +1,23 @@
+{
+ "app": "Petit BamBou",
+ "liveUrl": "https://eddieatadapty.github.io/petitbambou-flow-rebuild/",
+ "flows": [
+  {"channel": "Meta", "ad": "À quand remonte votre dernier moment pour vous, sans culpabilité ?", "headline": "Five minutes for you, without guilt.", "paywall_opens_on": "their moment of the day: “Your five minutes, every morning”", "note": "one minute of extended exhale before any account"},
+  {"channel": "Meta", "ad": "Se réveiller la nuit, le cœur emballé et la to-do list en tête, n'est pas une fatalité", "headline": "Calm the racing heart, then sleep.", "paywall_opens_on": "the Sleep programs", "note": "five minutes of cardiac coherence with the flower, night version"},
+  {"channel": "Meta", "ad": "Découvrir la méditation de pleine conscience, à son rythme", "headline": "Meditation, one step at a time.", "paywall_opens_on": "Discovery stays free, then the year", "note": "Session 1 of Discovery before the account"}
+ ],
+ "prices": {"yearly": "$79.99", "monthly": "$9.99", "half_yearly": "$45.99", "trial": "none", "fr": {"yearly": "69,99 €", "monthly": "9,99 €", "half_yearly": "41,99 €"}, "es": {"yearly": "59,90 €", "monthly": "8,99 €", "half_yearly": "29,99 €"}, "source": "App Store listings (US, France, Spain); their Subscription screen"},
+ "today": {"text": "every install meets “Meditating has never been this simple !”, creates an account, answers a consent screen and two system prompts, and sees no price until a locked program or the Subscription tab", "source": "audit_frames"},
+ "asks": [],
+ "paywall": {"headline": "Access it all, right at your fingertips and in your ears.", "uses_answers": false},
+ "rebuild": "each Meta ad gets its own first launch: the ad’s promise on the welcome screen, one question, one short session before the account, then the Solo card once, headed by their answer",
+ "ideas": [
+  {"n": 1, "title": "A first session before the account", "screen": "First session", "outcome": "CR to purchase +10–20%"},
+  {"n": 2, "title": "Show the price once, right after that session", "screen": "Paywall", "outcome": "CR to purchase +10–15%"},
+  {"n": 3, "title": "Open on the ad’s own words", "screen": "Welcome", "outcome": "CR to purchase +5–10%"},
+  {"n": 4, "title": "Make the year’s saving impossible to miss", "screen": "Paywall", "outcome": "ARPU +5–10%"},
+  {"n": 5, "title": "On ✕, offer six months before the free version", "screen": "Offer", "outcome": "CR on the offer +3–8%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"},
+ "languages": ["en", "fr", "es"]
+}
